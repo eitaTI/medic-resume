@@ -52,7 +52,7 @@ Exibir um alerta no topo de **cada passo** quando houver erros em campos de outr
 {passoAtual !== 2 && errors.exames && (
   <div className="mb-4 p-3 bg-amber-50 dark:bg-amber-900/20 border border-amber-200
     dark:border-amber-800 rounded-lg text-amber-700 dark:text-amber-400 text-sm">
-    ⚠️ Existem erros na etapa de <strong>Exames</strong>.
+    Existem erros na etapa de <strong>Exames</strong>.
     Volte ao Passo 2 para corrigir antes de enviar.
   </div>
 )}
@@ -60,14 +60,14 @@ Exibir um alerta no topo de **cada passo** quando houver erros em campos de outr
 {passoAtual === 3 && errors.cabecalhoLaudo && (
   <div className="mb-4 p-3 bg-amber-50 dark:bg-amber-900/20 border border-amber-200
     dark:border-amber-800 rounded-lg text-amber-700 dark:text-amber-400 text-sm">
-    ⚠️ Preencha o <strong>Cabeçalho</strong> e <strong>Rodapé do Laudo</strong> (Passo 2).
+    Preencha o <strong>Cabeçalho</strong> e <strong>Rodapé do Laudo</strong> (Passo 2).
   </div>
 )}
 
 {passoAtual !== 1 && errors.usuarios && (
   <div className="mb-4 p-3 bg-amber-50 dark:bg-amber-900/20 border border-amber-200
     dark:border-amber-800 rounded-lg text-amber-700 dark:text-amber-400 text-sm">
-    ⚠️ Existem erros na etapa de <strong>Usuários</strong>.
+    Existem erros na etapa de <strong>Usuários</strong>.
     Volte ao Passo 1 para corrigir antes de enviar.
   </div>
 )}

@@ -38,13 +38,18 @@ Formato: `v{major}.{minor}.{patch}` — ex: `v1.0.0`, `v1.1.0`.
 node_modules/  .next/  .env  .env.local  *.db  backups/  data/uploads/
 ```
 
-## Boas Práticas
+## Boas práticas
 
-- ✅ Commits pequenos e frequentes
-- ✅ Mensagens descritivas
-- ❌ Commits direto na `main`
-- ❌ Commits gigantes com múltiplas mudanças
-- ❌ Mensagens vagas como "fix" ou "update"
+Recomendado:
+
+- Commits pequenos e frequentes
+- Mensagens descritivas
+
+Evitar:
+
+- Commits direto na `main`
+- Commits gigantes com múltiplas mudanças
+- Mensagens vagas como "fix" ou "update"
 
 ## Checklist de Pull Request
 

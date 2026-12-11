@@ -1,64 +1,128 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="680" viewBox="0 0 1080 680" role="img" aria-label="Arquitetura e dados (visão de deploy)">
-<title>Arquitetura e dados (visão de deploy)</title>
-<rect x="0" y="0" width="1080" height="680" rx="16" fill="#f6f8fa"/>
-<text x="24" y="38" font-size="20" font-weight="bold" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">Arquitetura e dados (visão de deploy)</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="740" viewBox="0 0 1160 740" role="img" aria-label="Arquitetura e dados (visao de deploy)">
+<title>Arquitetura e dados (visao de deploy)</title>
+<rect x="0" y="0" width="1160" height="740" rx="10" fill="#f4f6f8"/>
+<g stroke="#dfe5ea" stroke-width="0.7">
+<line x1="40" y1="0" x2="40" y2="740"/>
+<line x1="80" y1="0" x2="80" y2="740"/>
+<line x1="120" y1="0" x2="120" y2="740"/>
+<line x1="160" y1="0" x2="160" y2="740"/>
+<line x1="200" y1="0" x2="200" y2="740"/>
+<line x1="240" y1="0" x2="240" y2="740"/>
+<line x1="280" y1="0" x2="280" y2="740"/>
+<line x1="320" y1="0" x2="320" y2="740"/>
+<line x1="360" y1="0" x2="360" y2="740"/>
+<line x1="400" y1="0" x2="400" y2="740"/>
+<line x1="440" y1="0" x2="440" y2="740"/>
+<line x1="480" y1="0" x2="480" y2="740"/>
+<line x1="520" y1="0" x2="520" y2="740"/>
+<line x1="560" y1="0" x2="560" y2="740"/>
+<line x1="600" y1="0" x2="600" y2="740"/>
+<line x1="640" y1="0" x2="640" y2="740"/>
+<line x1="680" y1="0" x2="680" y2="740"/>
+<line x1="720" y1="0" x2="720" y2="740"/>
+<line x1="760" y1="0" x2="760" y2="740"/>
+<line x1="800" y1="0" x2="800" y2="740"/>
+<line x1="840" y1="0" x2="840" y2="740"/>
+<line x1="880" y1="0" x2="880" y2="740"/>
+<line x1="920" y1="0" x2="920" y2="740"/>
+<line x1="960" y1="0" x2="960" y2="740"/>
+<line x1="1000" y1="0" x2="1000" y2="740"/>
+<line x1="1040" y1="0" x2="1040" y2="740"/>
+<line x1="1080" y1="0" x2="1080" y2="740"/>
+<line x1="1120" y1="0" x2="1120" y2="740"/>
+<line x1="0" y1="40" x2="1160" y2="40"/>
+<line x1="0" y1="80" x2="1160" y2="80"/>
+<line x1="0" y1="120" x2="1160" y2="120"/>
+<line x1="0" y1="160" x2="1160" y2="160"/>
+<line x1="0" y1="200" x2="1160" y2="200"/>
+<line x1="0" y1="240" x2="1160" y2="240"/>
+<line x1="0" y1="280" x2="1160" y2="280"/>
+<line x1="0" y1="320" x2="1160" y2="320"/>
+<line x1="0" y1="360" x2="1160" y2="360"/>
+<line x1="0" y1="400" x2="1160" y2="400"/>
+<line x1="0" y1="440" x2="1160" y2="440"/>
+<line x1="0" y1="480" x2="1160" y2="480"/>
+<line x1="0" y1="520" x2="1160" y2="520"/>
+<line x1="0" y1="560" x2="1160" y2="560"/>
+<line x1="0" y1="600" x2="1160" y2="600"/>
+<line x1="0" y1="640" x2="1160" y2="640"/>
+<line x1="0" y1="680" x2="1160" y2="680"/>
+<line x1="0" y1="720" x2="1160" y2="720"/>
+</g>
+
+<text x="24" y="34" font-size="18" font-weight="bold" fill="#1c2733" font-family="Verdana, Arial, Helvetica, sans-serif">Arquitetura e dados (visao de deploy)</text>
+<text x="24" y="54" font-size="11.5" fill="#5b6b7b" font-family="Verdana, Arial, Helvetica, sans-serif">docs/dev/ARQUITETURA.md + docker-compose.yml + bitbucket-pipelines.yml</text>
 <g>
-<rect x="24" y="80" width="310" height="220" rx="12" fill="#ddf4ff" stroke="#0969da" stroke-width="2"/>
-<path d="M 36 80 H 322 Q 334 80 334 92 V 111 H 24 V 92 Q 24 80 36 80 Z" fill="#0969da"/>
-<text x="179" y="102" text-anchor="middle" font-size="13" font-weight="bold" fill="#ffffff" font-family="Segoe UI, Verdana, Arial, sans-serif">Next.js 16 App Router</text>
-<text x="179" y="125" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">Client: wizard (/formulario),</text>
-<text x="179" y="139" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">login, admin (useActionState)</text>
-<text x="179" y="153" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">Server: Actions + API routes</text>
-<text x="179" y="167" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">Auth: Better Auth (sessão)</text>
+<rect x="24" y="90" width="360" height="230" rx="8" fill="#ffffff" stroke="#2f5d8a" stroke-width="1.6"/>
+<path d="M 32 90 H 376 Q 384 90 384 98 V 120 H 24 V 98 Q 24 90 32 90 Z" fill="#2f5d8a"/>
+<circle cx="40" cy="105" r="10" fill="#ffffff" opacity="0.92"/>
+<text x="40" y="109" text-anchor="middle" font-size="11" font-weight="bold" fill="#2f5d8a" font-family="Verdana, Arial, Helvetica, sans-serif">1</text>
+<text x="212" y="111" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff" font-family="Verdana, Arial, Helvetica, sans-serif">Next.js 16 App Router</text>
+<text x="204" y="134" text-anchor="middle" font-size="11" fill="#1c2733" font-family="Verdana, Arial, Helvetica, sans-serif">Client: wizard (/formulario),</text>
+<text x="204" y="148" text-anchor="middle" font-size="11" fill="#1c2733" font-family="Verdana, Arial, Helvetica, sans-serif">login, admin (useActionState)</text>
+<text x="204" y="162" text-anchor="middle" font-size="11" fill="#1c2733" font-family="Verdana, Arial, Helvetica, sans-serif">Server: Actions + API routes</text>
+<text x="204" y="176" text-anchor="middle" font-size="11" fill="#1c2733" font-family="Verdana, Arial, Helvetica, sans-serif">Auth: Better Auth (sessao)</text>
 </g>
 <g>
-<rect x="385" y="80" width="310" height="220" rx="12" fill="#dafbe1" stroke="#1a7f37" stroke-width="2"/>
-<path d="M 397 80 H 683 Q 695 80 695 92 V 111 H 385 V 92 Q 385 80 397 80 Z" fill="#1a7f37"/>
-<text x="540" y="102" text-anchor="middle" font-size="13" font-weight="bold" fill="#ffffff" font-family="Segoe UI, Verdana, Arial, sans-serif">SQLite + Prisma v7</text>
-<text x="540" y="125" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">Clinica 1—N Medico/</text>
-<text x="540" y="139" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">Exame/Dispositivo</text>
-<text x="540" y="153" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">User/Session/Account</text>
-<text x="540" y="167" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">AuditLog (imutável)</text>
+<rect x="400" y="90" width="360" height="230" rx="8" fill="#eef6ee" stroke="#2e7d46" stroke-width="1.6"/>
+<path d="M 408 90 H 752 Q 760 90 760 98 V 120 H 400 V 98 Q 400 90 408 90 Z" fill="#2e7d46"/>
+<circle cx="416" cy="105" r="10" fill="#ffffff" opacity="0.92"/>
+<text x="416" y="109" text-anchor="middle" font-size="11" font-weight="bold" fill="#2e7d46" font-family="Verdana, Arial, Helvetica, sans-serif">2</text>
+<text x="588" y="111" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff" font-family="Verdana, Arial, Helvetica, sans-serif">SQLite + Prisma v7</text>
+<text x="580" y="134" text-anchor="middle" font-size="11" fill="#1c2733" font-family="Verdana, Arial, Helvetica, sans-serif">Clinica 1-N Medico /</text>
+<text x="580" y="148" text-anchor="middle" font-size="11" fill="#1c2733" font-family="Verdana, Arial, Helvetica, sans-serif">Exame / Dispositivo</text>
+<text x="580" y="162" text-anchor="middle" font-size="11" fill="#1c2733" font-family="Verdana, Arial, Helvetica, sans-serif">User / Session / Account</text>
+<text x="580" y="176" text-anchor="middle" font-size="11" fill="#1c2733" font-family="Verdana, Arial, Helvetica, sans-serif">AuditLog (imutavel)</text>
 </g>
 <g>
-<rect x="746" y="80" width="310" height="220" rx="12" fill="#fff8c5" stroke="#9a6700" stroke-width="2"/>
-<path d="M 758 80 H 1044 Q 1056 80 1056 92 V 111 H 746 V 92 Q 746 80 758 80 Z" fill="#9a6700"/>
-<text x="901" y="102" text-anchor="middle" font-size="13" font-weight="bold" fill="#ffffff" font-family="Segoe UI, Verdana, Arial, sans-serif">Jira Cloud (jira.js)</text>
-<text x="901" y="125" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">createIssue + anexos</text>
-<text x="901" y="139" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">fail-open na aprovação</text>
-<text x="901" y="153" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">retry via sincronizarJira()</text>
-<text x="901" y="167" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">live test gated (opt-in)</text>
+<rect x="776" y="90" width="360" height="230" rx="8" fill="#fdf6e3" stroke="#8a6d1a" stroke-width="1.6"/>
+<path d="M 784 90 H 1128 Q 1136 90 1136 98 V 120 H 776 V 98 Q 776 90 784 90 Z" fill="#8a6d1a"/>
+<circle cx="792" cy="105" r="10" fill="#ffffff" opacity="0.92"/>
+<text x="792" y="109" text-anchor="middle" font-size="11" font-weight="bold" fill="#8a6d1a" font-family="Verdana, Arial, Helvetica, sans-serif">3</text>
+<text x="964" y="111" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff" font-family="Verdana, Arial, Helvetica, sans-serif">Jira Cloud (jira.js)</text>
+<text x="956" y="134" text-anchor="middle" font-size="11" fill="#1c2733" font-family="Verdana, Arial, Helvetica, sans-serif">createIssue + anexos</text>
+<text x="956" y="148" text-anchor="middle" font-size="11" fill="#1c2733" font-family="Verdana, Arial, Helvetica, sans-serif">fail-open na aprovacao</text>
+<text x="956" y="162" text-anchor="middle" font-size="11" fill="#1c2733" font-family="Verdana, Arial, Helvetica, sans-serif">retry via sincronizarJira()</text>
+<text x="956" y="176" text-anchor="middle" font-size="11" fill="#1c2733" font-family="Verdana, Arial, Helvetica, sans-serif">live test gated (opt-in)</text>
 </g>
-<line x1="334" y1="150" x2="385" y2="150" stroke="#57606a" stroke-width="2"/>
-<polygon points="385,150 376,146 376,154" fill="#57606a"/>
-<line x1="695" y1="150" x2="746" y2="150" stroke="#57606a" stroke-width="2"/>
-<polygon points="746,150 737,146 737,154" fill="#57606a"/>
-<text x="726.5" y="144" font-size="11" font-style="italic" fill="#57606a" font-family="Segoe UI, Verdana, Arial, sans-serif">aprova</text>
+<line x1="384" y1="200" x2="400" y2="200" stroke="#5b6b7b" stroke-width="1.6"/>
+<polygon points="400,200 392,196 392,204" fill="#5b6b7b"/>
+<line x1="760" y1="200" x2="776" y2="200" stroke="#5b6b7b" stroke-width="1.6"/>
+<polygon points="776,200 768,196 768,204" fill="#5b6b7b"/>
+<rect x="771" y="182" width="49.599999999999994" height="16" rx="3" fill="#ffffff" stroke="#5b6b7b" stroke-width="0.8"/>
+<text x="776" y="194" font-size="10.5" fill="#1c2733" font-family="Verdana, Arial, Helvetica, sans-serif">aprova</text>
 <g>
-<rect x="24" y="340" width="500" height="150" rx="12" fill="#f6f8fa" stroke="#57606a" stroke-width="2"/>
-<path d="M 36 340 H 512 Q 524 340 524 352 V 371 H 24 V 352 Q 24 340 36 340 Z" fill="#57606a"/>
-<text x="274" y="362" text-anchor="middle" font-size="13" font-weight="bold" fill="#ffffff" font-family="Segoe UI, Verdana, Arial, sans-serif">Arquivos (LGPD)</text>
-<text x="274" y="385" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">data/uploads/&lt;slug&gt;-&lt;ts&gt;/{logo,assinaturas,laudos} · data/branding</text>
-<text x="274" y="399" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">(override) vs public/branding (padrão)</text>
-<text x="274" y="413" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">Servidos por /api/uploads e /api/branding (sessão + anti</text>
-<text x="274" y="427" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">path-traversal)</text>
-</g>
-<g>
-<rect x="556" y="340" width="500" height="150" rx="12" fill="#f6f8fa" stroke="#57606a" stroke-width="2"/>
-<path d="M 568 340 H 1044 Q 1056 340 1056 352 V 371 H 556 V 352 Q 556 340 568 340 Z" fill="#57606a"/>
-<text x="806" y="362" text-anchor="middle" font-size="13" font-weight="bold" fill="#ffffff" font-family="Segoe UI, Verdana, Arial, sans-serif">Deploy e CI</text>
-<text x="806" y="385" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">Docker multi-stage (node:24-alpine + better-sqlite3)</text>
-<text x="806" y="399" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">bitbucket-pipelines.yml: test (lint/build/Vitest/Playwright) →</text>
-<text x="806" y="413" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">docker (push)</text>
-<text x="806" y="427" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">Volumes: uploads, sqlite-data, branding · backup.sh/restore.sh (30</text>
-<text x="806" y="441" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">dias)</text>
+<rect x="24" y="360" width="548" height="160" rx="8" fill="#ffffff" stroke="#5b6b7b" stroke-width="1.6"/>
+<path d="M 32 360 H 564 Q 572 360 572 368 V 390 H 24 V 368 Q 24 360 32 360 Z" fill="#3d4c5c"/>
+<text x="298" y="381" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff" font-family="Verdana, Arial, Helvetica, sans-serif">Arquivos (LGPD)</text>
+<text x="298" y="404" text-anchor="middle" font-size="11" fill="#1c2733" font-family="Verdana, Arial, Helvetica, sans-serif">data/uploads/&lt;slug&gt;-&lt;ts&gt;/{logo,assinaturas,laudos} - data/branding</text>
+<text x="298" y="418" text-anchor="middle" font-size="11" fill="#1c2733" font-family="Verdana, Arial, Helvetica, sans-serif">(override) vs public/branding (padrao)</text>
+<text x="298" y="432" text-anchor="middle" font-size="11" fill="#1c2733" font-family="Verdana, Arial, Helvetica, sans-serif">Servidos por /api/uploads e /api/branding (sessao + anti path-traversal)</text>
 </g>
 <g>
-<rect x="24" y="520" width="1032" height="120" rx="12" fill="#ddf4ff" stroke="#0969da" stroke-width="2"/>
-<path d="M 36 520 H 1044 Q 1056 520 1056 532 V 551 H 24 V 532 Q 24 520 36 520 Z" fill="#0969da"/>
-<text x="540" y="542" text-anchor="middle" font-size="13" font-weight="bold" fill="#ffffff" font-family="Segoe UI, Verdana, Arial, sans-serif">Portas e limites</text>
-<text x="540" y="565" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">Dev: :3000 · Produção (compose): :3100→:3000 · Upload: 10 MB/arquivo e 35 MB/submissão · Branding: PNG/JPEG/WebP até 5 MB por</text>
-<text x="540" y="579" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">slot.</text>
+<rect x="588" y="360" width="548" height="160" rx="8" fill="#ffffff" stroke="#5b6b7b" stroke-width="1.6"/>
+<path d="M 596 360 H 1128 Q 1136 360 1136 368 V 390 H 588 V 368 Q 588 360 596 360 Z" fill="#3d4c5c"/>
+<text x="862" y="381" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff" font-family="Verdana, Arial, Helvetica, sans-serif">Deploy e CI</text>
+<text x="862" y="404" text-anchor="middle" font-size="11" fill="#1c2733" font-family="Verdana, Arial, Helvetica, sans-serif">Docker multi-stage (node:24-alpine + better-sqlite3)</text>
+<text x="862" y="418" text-anchor="middle" font-size="11" fill="#1c2733" font-family="Verdana, Arial, Helvetica, sans-serif">bitbucket-pipelines.yml: test (lint/build/Vitest/Playwright) e docker</text>
+<text x="862" y="432" text-anchor="middle" font-size="11" fill="#1c2733" font-family="Verdana, Arial, Helvetica, sans-serif">(push)</text>
+<text x="862" y="446" text-anchor="middle" font-size="11" fill="#1c2733" font-family="Verdana, Arial, Helvetica, sans-serif">Volumes: uploads, sqlite-data, branding - backup.sh/restore.sh (30 dias)</text>
+</g>
+<g>
+<rect x="24" y="550" width="1112" height="110" rx="8" fill="#ffffff" stroke="#2f5d8a" stroke-width="1.6"/>
+<path d="M 32 550 H 1128 Q 1136 550 1136 558 V 580 H 24 V 558 Q 24 550 32 550 Z" fill="#2f5d8a"/>
+<text x="580" y="571" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff" font-family="Verdana, Arial, Helvetica, sans-serif">Portas e limites</text>
+<text x="580" y="594" text-anchor="middle" font-size="11" fill="#1c2733" font-family="Verdana, Arial, Helvetica, sans-serif">Dev :3000 - Producao (compose) :3100 para :3000 - Upload: 10 MB/arquivo e 35 MB/submissao - Branding: PNG/JPEG/WebP ate 5 MB por slot.</text>
+</g>
+<g font-family="Verdana, Arial, Helvetica, sans-serif">
+<rect x="806" y="674" width="330" height="74" rx="6" fill="#ffffff" stroke="#5b6b7b" stroke-width="1"/>
+<text x="816" y="691" font-size="11" font-weight="bold" fill="#1c2733">Legenda</text>
+<rect x="816" y="700" width="22" height="11" rx="2" fill="#ffffff" stroke="#2f5d8a" stroke-width="1.2"/>
+<text x="844" y="710" font-size="10.5" fill="#1c2733">aplicacao / infra</text>
+<rect x="816" y="718" width="22" height="11" rx="2" fill="#eef6ee" stroke="#2e7d46" stroke-width="1.2"/>
+<text x="844" y="728" font-size="10.5" fill="#1c2733">dados persistidos</text>
+<rect x="816" y="736" width="22" height="11" rx="2" fill="#fdf6e3" stroke="#8a6d1a" stroke-width="1.2"/>
+<text x="844" y="746" font-size="10.5" fill="#1c2733">integracao externa</text>
 </g>
 </svg>
