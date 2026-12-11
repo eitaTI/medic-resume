@@ -1,142 +1,111 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="720" viewBox="0 0 1160 720" role="img" aria-label="Mapa de telas e estados (publico x admin)">
-<title>Mapa de telas e estados (publico x admin)</title>
-<rect x="0" y="0" width="1160" height="720" rx="10" fill="#f4f6f8"/>
-<g stroke="#dfe5ea" stroke-width="0.7">
-<line x1="40" y1="0" x2="40" y2="720"/>
-<line x1="80" y1="0" x2="80" y2="720"/>
-<line x1="120" y1="0" x2="120" y2="720"/>
-<line x1="160" y1="0" x2="160" y2="720"/>
-<line x1="200" y1="0" x2="200" y2="720"/>
-<line x1="240" y1="0" x2="240" y2="720"/>
-<line x1="280" y1="0" x2="280" y2="720"/>
-<line x1="320" y1="0" x2="320" y2="720"/>
-<line x1="360" y1="0" x2="360" y2="720"/>
-<line x1="400" y1="0" x2="400" y2="720"/>
-<line x1="440" y1="0" x2="440" y2="720"/>
-<line x1="480" y1="0" x2="480" y2="720"/>
-<line x1="520" y1="0" x2="520" y2="720"/>
-<line x1="560" y1="0" x2="560" y2="720"/>
-<line x1="600" y1="0" x2="600" y2="720"/>
-<line x1="640" y1="0" x2="640" y2="720"/>
-<line x1="680" y1="0" x2="680" y2="720"/>
-<line x1="720" y1="0" x2="720" y2="720"/>
-<line x1="760" y1="0" x2="760" y2="720"/>
-<line x1="800" y1="0" x2="800" y2="720"/>
-<line x1="840" y1="0" x2="840" y2="720"/>
-<line x1="880" y1="0" x2="880" y2="720"/>
-<line x1="920" y1="0" x2="920" y2="720"/>
-<line x1="960" y1="0" x2="960" y2="720"/>
-<line x1="1000" y1="0" x2="1000" y2="720"/>
-<line x1="1040" y1="0" x2="1040" y2="720"/>
-<line x1="1080" y1="0" x2="1080" y2="720"/>
-<line x1="1120" y1="0" x2="1120" y2="720"/>
-<line x1="0" y1="40" x2="1160" y2="40"/>
-<line x1="0" y1="80" x2="1160" y2="80"/>
-<line x1="0" y1="120" x2="1160" y2="120"/>
-<line x1="0" y1="160" x2="1160" y2="160"/>
-<line x1="0" y1="200" x2="1160" y2="200"/>
-<line x1="0" y1="240" x2="1160" y2="240"/>
-<line x1="0" y1="280" x2="1160" y2="280"/>
-<line x1="0" y1="320" x2="1160" y2="320"/>
-<line x1="0" y1="360" x2="1160" y2="360"/>
-<line x1="0" y1="400" x2="1160" y2="400"/>
-<line x1="0" y1="440" x2="1160" y2="440"/>
-<line x1="0" y1="480" x2="1160" y2="480"/>
-<line x1="0" y1="520" x2="1160" y2="520"/>
-<line x1="0" y1="560" x2="1160" y2="560"/>
-<line x1="0" y1="600" x2="1160" y2="600"/>
-<line x1="0" y1="640" x2="1160" y2="640"/>
-<line x1="0" y1="680" x2="1160" y2="680"/>
-</g>
-
-<text x="24" y="34" font-size="18" font-weight="bold" fill="#1c2733" font-family="Verdana, Arial, Helvetica, sans-serif">Mapa de telas e estados (publico x admin)</text>
-<text x="24" y="54" font-size="11.5" fill="#5b6b7b" font-family="Verdana, Arial, Helvetica, sans-serif">app/*/page.tsx + app/admin/layout.tsx</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="626" viewBox="0 0 1200 626" role="img" aria-label="Mapa de telas e estados (público × admin)">
+<title>Mapa de telas e estados (público × admin)</title>
+<defs>
+<marker id="arr" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4d5d6e"/></marker>
+</defs>
+<rect x="1" y="1" width="1198" height="624" rx="14" fill="#ffffff" stroke="#c9d2dc" stroke-width="1.4"/>
+<text x="36" y="44" font-size="22" font-weight="bold" fill="#17222e" font-family="Verdana, Arial, Helvetica, sans-serif">Mapa de telas e estados (público × admin)</text>
+<text x="1164" y="44" text-anchor="end" font-size="11.5" fill="#5a6b7c" font-family="Verdana, Arial, Helvetica, sans-serif">FIG <tspan font-weight="bold">06</tspan></text>
+<text x="36" y="66" font-size="12.5" fill="#5a6b7c" font-family="Verdana, Arial, Helvetica, sans-serif">app/*/page.tsx · app/admin/layout.tsx</text>
+<text x="1164" y="66" text-anchor="end" font-size="11.5" fill="#5a6b7c" font-family="Verdana, Arial, Helvetica, sans-serif">zsc_formularios</text>
+<line x1="36" y1="84" x2="1164" y2="84" stroke="#c9d2dc" stroke-width="1"/>
 <g>
-<rect x="24" y="90" width="360" height="210" rx="8" fill="#ffffff" stroke="#2f5d8a" stroke-width="1.6"/>
-<path d="M 32 90 H 376 Q 384 90 384 98 V 120 H 24 V 98 Q 24 90 32 90 Z" fill="#2f5d8a"/>
-<circle cx="40" cy="105" r="10" fill="#ffffff" opacity="0.92"/>
-<text x="40" y="109" text-anchor="middle" font-size="11" font-weight="bold" fill="#2f5d8a" font-family="Verdana, Arial, Helvetica, sans-serif">1</text>
-<text x="212" y="111" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff" font-family="Verdana, Arial, Helvetica, sans-serif">/formulario (publica)</text>
-<text x="204" y="134" text-anchor="middle" font-size="11" fill="#1c2733" font-family="Verdana, Arial, Helvetica, sans-serif">Stepper em 5 etapas</text>
-<text x="204" y="148" text-anchor="middle" font-size="11" fill="#1c2733" font-family="Verdana, Arial, Helvetica, sans-serif">Validacao por passo</text>
-<text x="204" y="162" text-anchor="middle" font-size="11" fill="#1c2733" font-family="Verdana, Arial, Helvetica, sans-serif">Banner cross-step</text>
-<text x="204" y="176" text-anchor="middle" font-size="11" fill="#1c2733" font-family="Verdana, Arial, Helvetica, sans-serif">Rascunho local</text>
+<rect x="32" y="106" width="360" height="141" rx="9" fill="#ffffff" stroke="#245a8f" stroke-width="1.6"/>
+<path d="M 41 106 H 383 Q 392 106 392 115 V 143 H 32 V 115 Q 32 106 41 106 Z" fill="#245a8f"/>
+<circle cx="52" cy="124.5" r="11" fill="#ffffff"/>
+<text x="52" y="128.5" text-anchor="middle" font-size="12" font-weight="bold" fill="#245a8f" font-family="Verdana, Arial, Helvetica, sans-serif">1</text>
+<text x="222" y="132" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#ffffff" font-family="Verdana, Arial, Helvetica, sans-serif">/formulario (pública)</text>
+<text x="50" y="170" font-size="13" fill="#17222e" font-family="Verdana, Arial, Helvetica, sans-serif">Stepper em 5 etapas</text>
+<text x="50" y="189" font-size="13" fill="#17222e" font-family="Verdana, Arial, Helvetica, sans-serif">Validação por passo</text>
+<text x="50" y="208" font-size="13" fill="#17222e" font-family="Verdana, Arial, Helvetica, sans-serif">Banner cross-step</text>
+<text x="50" y="227" font-size="13" fill="#17222e" font-family="Verdana, Arial, Helvetica, sans-serif">Rascunho local</text>
 </g>
-<line x1="384" y1="195" x2="435" y2="195" stroke="#5b6b7b" stroke-width="1.6"/>
-<polygon points="435,195 427,191 427,199" fill="#5b6b7b"/>
-<rect x="412.5" y="177" width="43" height="16" rx="3" fill="#ffffff" stroke="#5b6b7b" stroke-width="0.8"/>
-<text x="417.5" y="189" font-size="10.5" fill="#1c2733" font-family="Verdana, Arial, Helvetica, sans-serif">envia</text>
+<line x1="392" y1="166" x2="455" y2="166" stroke="#4d5d6e" stroke-width="1.8" marker-end="url(#arr)"/>
+<g font-family="Verdana, Arial, Helvetica, sans-serif"><rect x="396" y="140" width="55" height="20" rx="10" fill="#ffffff" stroke="#4d5d6e" stroke-width="1"/>
+<text x="423.5" y="154.5" text-anchor="middle" font-size="11.5" fill="#17222e">envia</text></g>
 <g>
-<rect x="435" y="90" width="290" height="210" rx="8" fill="#eef6ee" stroke="#2e7d46" stroke-width="1.6"/>
-<path d="M 443 90 H 717 Q 725 90 725 98 V 120 H 435 V 98 Q 435 90 443 90 Z" fill="#2e7d46"/>
-<circle cx="451" cy="105" r="10" fill="#ffffff" opacity="0.92"/>
-<text x="451" y="109" text-anchor="middle" font-size="11" font-weight="bold" fill="#2e7d46" font-family="Verdana, Arial, Helvetica, sans-serif">2</text>
-<text x="588" y="111" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff" font-family="Verdana, Arial, Helvetica, sans-serif">Sucesso</text>
-<text x="580" y="134" text-anchor="middle" font-size="11" fill="#1c2733" font-family="Verdana, Arial, Helvetica, sans-serif">Tela de confirmacao</text>
-<text x="580" y="148" text-anchor="middle" font-size="11" fill="#1c2733" font-family="Verdana, Arial, Helvetica, sans-serif">&quot;Cadastro enviado!&quot;</text>
-<text x="580" y="162" text-anchor="middle" font-size="11" fill="#1c2733" font-family="Verdana, Arial, Helvetica, sans-serif">Aguarda contato do time</text>
+<rect x="455" y="106" width="290" height="122" rx="9" fill="#eef6ee" stroke="#2e7d46" stroke-width="1.6"/>
+<path d="M 464 106 H 736 Q 745 106 745 115 V 143 H 455 V 115 Q 455 106 464 106 Z" fill="#2e7d46"/>
+<circle cx="475" cy="124.5" r="11" fill="#ffffff"/>
+<text x="475" y="128.5" text-anchor="middle" font-size="12" font-weight="bold" fill="#2e7d46" font-family="Verdana, Arial, Helvetica, sans-serif">2</text>
+<text x="610" y="132" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#ffffff" font-family="Verdana, Arial, Helvetica, sans-serif">Sucesso</text>
+<text x="473" y="170" font-size="13" fill="#17222e" font-family="Verdana, Arial, Helvetica, sans-serif">Tela de confirmação</text>
+<text x="473" y="189" font-size="13" fill="#17222e" font-family="Verdana, Arial, Helvetica, sans-serif">&quot;Cadastro enviado!&quot;</text>
+<text x="473" y="208" font-size="13" fill="#17222e" font-family="Verdana, Arial, Helvetica, sans-serif">Aguarda contato do time</text>
 </g>
 <g>
-<rect x="776" y="90" width="360" height="210" rx="8" fill="#fdf6e3" stroke="#8a6d1a" stroke-width="1.6"/>
-<path d="M 784 90 H 1128 Q 1136 90 1136 98 V 120 H 776 V 98 Q 776 90 784 90 Z" fill="#8a6d1a"/>
-<circle cx="792" cy="105" r="10" fill="#ffffff" opacity="0.92"/>
-<text x="792" y="109" text-anchor="middle" font-size="11" font-weight="bold" fill="#8a6d1a" font-family="Verdana, Arial, Helvetica, sans-serif">3</text>
-<text x="964" y="111" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff" font-family="Verdana, Arial, Helvetica, sans-serif">/login e /admin</text>
-<text x="956" y="134" text-anchor="middle" font-size="11" fill="#1c2733" font-family="Verdana, Arial, Helvetica, sans-serif">Better Auth (email + senha)</text>
-<text x="956" y="148" text-anchor="middle" font-size="11" fill="#1c2733" font-family="Verdana, Arial, Helvetica, sans-serif">Layout protege /admin</text>
-<text x="956" y="162" text-anchor="middle" font-size="11" fill="#1c2733" font-family="Verdana, Arial, Helvetica, sans-serif">Cookie better-auth.session_token</text>
+<rect x="808" y="106" width="360" height="122" rx="9" fill="#fdf6e1" stroke="#8a6d1a" stroke-width="1.6"/>
+<path d="M 817 106 H 1159 Q 1168 106 1168 115 V 143 H 808 V 115 Q 808 106 817 106 Z" fill="#8a6d1a"/>
+<circle cx="828" cy="124.5" r="11" fill="#ffffff"/>
+<text x="828" y="128.5" text-anchor="middle" font-size="12" font-weight="bold" fill="#8a6d1a" font-family="Verdana, Arial, Helvetica, sans-serif">3</text>
+<text x="998" y="132" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#ffffff" font-family="Verdana, Arial, Helvetica, sans-serif">/login e /admin</text>
+<text x="826" y="170" font-size="13" fill="#17222e" font-family="Verdana, Arial, Helvetica, sans-serif">Better Auth (email + senha)</text>
+<text x="826" y="189" font-size="13" fill="#17222e" font-family="Verdana, Arial, Helvetica, sans-serif">Layout protege /admin</text>
+<text x="826" y="208" font-size="13" fill="#17222e" font-family="Verdana, Arial, Helvetica, sans-serif">Cookie better-auth.session_token</text>
 </g>
 <g>
-<rect x="24" y="350" width="548" height="150" rx="8" fill="#ffffff" stroke="#2f5d8a" stroke-width="1.6"/>
-<path d="M 32 350 H 564 Q 572 350 572 358 V 380 H 24 V 358 Q 24 350 32 350 Z" fill="#2f5d8a"/>
-<circle cx="40" cy="365" r="10" fill="#ffffff" opacity="0.92"/>
-<text x="40" y="369" text-anchor="middle" font-size="11" font-weight="bold" fill="#2f5d8a" font-family="Verdana, Arial, Helvetica, sans-serif">4</text>
-<text x="306" y="371" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff" font-family="Verdana, Arial, Helvetica, sans-serif">/admin (lista)</text>
-<text x="298" y="394" text-anchor="middle" font-size="11" fill="#1c2733" font-family="Verdana, Arial, Helvetica, sans-serif">Filtra por status: PENDENTE</text>
-<text x="298" y="408" text-anchor="middle" font-size="11" fill="#1c2733" font-family="Verdana, Arial, Helvetica, sans-serif">APROVADA - REJEITADA</text>
-<text x="298" y="422" text-anchor="middle" font-size="11" fill="#1c2733" font-family="Verdana, Arial, Helvetica, sans-serif">Conta medicos / exames /</text>
-<text x="298" y="436" text-anchor="middle" font-size="11" fill="#1c2733" font-family="Verdana, Arial, Helvetica, sans-serif">equipamentos por clinica</text>
+<rect x="32" y="252" width="552" height="141" rx="9" fill="#f2f7fc" stroke="#245a8f" stroke-width="1.6"/>
+<path d="M 41 252 H 575 Q 584 252 584 261 V 289 H 32 V 261 Q 32 252 41 252 Z" fill="#245a8f"/>
+<circle cx="52" cy="270.5" r="11" fill="#ffffff"/>
+<text x="52" y="274.5" text-anchor="middle" font-size="12" font-weight="bold" fill="#245a8f" font-family="Verdana, Arial, Helvetica, sans-serif">4</text>
+<text x="318" y="278" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#ffffff" font-family="Verdana, Arial, Helvetica, sans-serif">/admin (lista)</text>
+<text x="50" y="316" font-size="13" fill="#17222e" font-family="Verdana, Arial, Helvetica, sans-serif">Filtro por status: PENDENTE,</text>
+<text x="50" y="335" font-size="13" fill="#17222e" font-family="Verdana, Arial, Helvetica, sans-serif">APROVADA, REJEITADA</text>
+<text x="50" y="354" font-size="13" fill="#17222e" font-family="Verdana, Arial, Helvetica, sans-serif">Conta médicos / exames /</text>
+<text x="50" y="373" font-size="13" fill="#17222e" font-family="Verdana, Arial, Helvetica, sans-serif">equipamentos por clínica</text>
 </g>
 <g>
-<rect x="588" y="350" width="548" height="150" rx="8" fill="#ffffff" stroke="#2f5d8a" stroke-width="1.6"/>
-<path d="M 596 350 H 1128 Q 1136 350 1136 358 V 380 H 588 V 358 Q 588 350 596 350 Z" fill="#2f5d8a"/>
-<circle cx="604" cy="365" r="10" fill="#ffffff" opacity="0.92"/>
-<text x="604" y="369" text-anchor="middle" font-size="11" font-weight="bold" fill="#2f5d8a" font-family="Verdana, Arial, Helvetica, sans-serif">5</text>
-<text x="870" y="371" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff" font-family="Verdana, Arial, Helvetica, sans-serif">/admin/submissao/[id]</text>
-<text x="862" y="394" text-anchor="middle" font-size="11" fill="#1c2733" font-family="Verdana, Arial, Helvetica, sans-serif">Detalhe completo</text>
-<text x="862" y="408" text-anchor="middle" font-size="11" fill="#1c2733" font-family="Verdana, Arial, Helvetica, sans-serif">Aprovar (Jira fail-open)</text>
-<text x="862" y="422" text-anchor="middle" font-size="11" fill="#1c2733" font-family="Verdana, Arial, Helvetica, sans-serif">Rejeitar (motivo)</text>
-<text x="862" y="436" text-anchor="middle" font-size="11" fill="#1c2733" font-family="Verdana, Arial, Helvetica, sans-serif">Tentar Jira novamente</text>
+<rect x="616" y="252" width="552" height="141" rx="9" fill="#f2f7fc" stroke="#245a8f" stroke-width="1.6"/>
+<path d="M 625 252 H 1159 Q 1168 252 1168 261 V 289 H 616 V 261 Q 616 252 625 252 Z" fill="#245a8f"/>
+<circle cx="636" cy="270.5" r="11" fill="#ffffff"/>
+<text x="636" y="274.5" text-anchor="middle" font-size="12" font-weight="bold" fill="#245a8f" font-family="Verdana, Arial, Helvetica, sans-serif">5</text>
+<text x="902" y="278" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#ffffff" font-family="Verdana, Arial, Helvetica, sans-serif">/admin/submissao/[id]</text>
+<text x="634" y="316" font-size="13" fill="#17222e" font-family="Verdana, Arial, Helvetica, sans-serif">Detalhe completo</text>
+<text x="634" y="335" font-size="13" fill="#17222e" font-family="Verdana, Arial, Helvetica, sans-serif">Aprovar (Jira fail-open)</text>
+<text x="634" y="354" font-size="13" fill="#17222e" font-family="Verdana, Arial, Helvetica, sans-serif">Rejeitar (motivo)</text>
+<text x="634" y="373" font-size="13" fill="#17222e" font-family="Verdana, Arial, Helvetica, sans-serif">Tentar Jira novamente</text>
 </g>
 <g>
-<rect x="24" y="530" width="360" height="120" rx="8" fill="#ffffff" stroke="#5b6b7b" stroke-width="1.6"/>
-<path d="M 32 530 H 376 Q 384 530 384 538 V 560 H 24 V 538 Q 24 530 32 530 Z" fill="#3d4c5c"/>
-<circle cx="40" cy="545" r="10" fill="#ffffff" opacity="0.92"/>
-<text x="40" y="549" text-anchor="middle" font-size="11" font-weight="bold" fill="#3d4c5c" font-family="Verdana, Arial, Helvetica, sans-serif">6</text>
-<text x="212" y="551" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff" font-family="Verdana, Arial, Helvetica, sans-serif">/admin/usuarios</text>
-<text x="204" y="574" text-anchor="middle" font-size="11" fill="#1c2733" font-family="Verdana, Arial, Helvetica, sans-serif">Criar / excluir admins</text>
-<text x="204" y="588" text-anchor="middle" font-size="11" fill="#1c2733" font-family="Verdana, Arial, Helvetica, sans-serif">Bloqueia auto-exclusao</text>
-<text x="204" y="602" text-anchor="middle" font-size="11" fill="#1c2733" font-family="Verdana, Arial, Helvetica, sans-serif">e exclusao do ultimo admin</text>
+<rect x="32" y="402" width="360" height="122" rx="9" fill="#ffffff" stroke="#46586a" stroke-width="1.6"/>
+<path d="M 41 402 H 383 Q 392 402 392 411 V 439 H 32 V 411 Q 32 402 41 402 Z" fill="#46586a"/>
+<circle cx="52" cy="420.5" r="11" fill="#ffffff"/>
+<text x="52" y="424.5" text-anchor="middle" font-size="12" font-weight="bold" fill="#46586a" font-family="Verdana, Arial, Helvetica, sans-serif">6</text>
+<text x="222" y="428" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#ffffff" font-family="Verdana, Arial, Helvetica, sans-serif">/admin/usuarios</text>
+<text x="50" y="466" font-size="13" fill="#17222e" font-family="Verdana, Arial, Helvetica, sans-serif">Criar / excluir admins</text>
+<text x="50" y="485" font-size="13" fill="#17222e" font-family="Verdana, Arial, Helvetica, sans-serif">Bloqueia auto-exclusão</text>
+<text x="50" y="504" font-size="13" fill="#17222e" font-family="Verdana, Arial, Helvetica, sans-serif">e exclusão do último admin</text>
 </g>
 <g>
-<rect x="400" y="530" width="360" height="120" rx="8" fill="#ffffff" stroke="#5b6b7b" stroke-width="1.6"/>
-<path d="M 408 530 H 752 Q 760 530 760 538 V 560 H 400 V 538 Q 400 530 408 530 Z" fill="#3d4c5c"/>
-<circle cx="416" cy="545" r="10" fill="#ffffff" opacity="0.92"/>
-<text x="416" y="549" text-anchor="middle" font-size="11" font-weight="bold" fill="#3d4c5c" font-family="Verdana, Arial, Helvetica, sans-serif">7</text>
-<text x="588" y="551" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff" font-family="Verdana, Arial, Helvetica, sans-serif">/admin/branding</text>
-<text x="580" y="574" text-anchor="middle" font-size="11" fill="#1c2733" font-family="Verdana, Arial, Helvetica, sans-serif">Upload de logo / fundo / icone</text>
-<text x="580" y="588" text-anchor="middle" font-size="11" fill="#1c2733" font-family="Verdana, Arial, Helvetica, sans-serif">Restaurar slot ou tudo</text>
-<text x="580" y="602" text-anchor="middle" font-size="11" fill="#1c2733" font-family="Verdana, Arial, Helvetica, sans-serif">Vigencia imediata (mtime)</text>
+<rect x="420" y="402" width="360" height="122" rx="9" fill="#ffffff" stroke="#46586a" stroke-width="1.6"/>
+<path d="M 429 402 H 771 Q 780 402 780 411 V 439 H 420 V 411 Q 420 402 429 402 Z" fill="#46586a"/>
+<circle cx="440" cy="420.5" r="11" fill="#ffffff"/>
+<text x="440" y="424.5" text-anchor="middle" font-size="12" font-weight="bold" fill="#46586a" font-family="Verdana, Arial, Helvetica, sans-serif">7</text>
+<text x="610" y="428" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#ffffff" font-family="Verdana, Arial, Helvetica, sans-serif">/admin/branding</text>
+<text x="438" y="466" font-size="13" fill="#17222e" font-family="Verdana, Arial, Helvetica, sans-serif">Upload de logo / fundo / ícone</text>
+<text x="438" y="485" font-size="13" fill="#17222e" font-family="Verdana, Arial, Helvetica, sans-serif">Restaurar slot ou tudo</text>
+<text x="438" y="504" font-size="13" fill="#17222e" font-family="Verdana, Arial, Helvetica, sans-serif">Vigência imediata (mtime)</text>
 </g>
 <g>
-<rect x="776" y="530" width="360" height="120" rx="8" fill="#ffffff" stroke="#5b6b7b" stroke-width="1.6"/>
-<path d="M 784 530 H 1128 Q 1136 530 1136 538 V 560 H 776 V 538 Q 776 530 784 530 Z" fill="#3d4c5c"/>
-<circle cx="792" cy="545" r="10" fill="#ffffff" opacity="0.92"/>
-<text x="792" y="549" text-anchor="middle" font-size="11" font-weight="bold" fill="#3d4c5c" font-family="Verdana, Arial, Helvetica, sans-serif">8</text>
-<text x="964" y="551" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff" font-family="Verdana, Arial, Helvetica, sans-serif">/admin/auditoria</text>
-<text x="956" y="574" text-anchor="middle" font-size="11" fill="#1c2733" font-family="Verdana, Arial, Helvetica, sans-serif">Quem fez o que e quando</text>
-<text x="956" y="588" text-anchor="middle" font-size="11" fill="#1c2733" font-family="Verdana, Arial, Helvetica, sans-serif">Filtro por acao / data</text>
-<text x="956" y="602" text-anchor="middle" font-size="11" fill="#1c2733" font-family="Verdana, Arial, Helvetica, sans-serif">Limite de 50 + IP</text>
+<rect x="808" y="402" width="360" height="122" rx="9" fill="#ffffff" stroke="#46586a" stroke-width="1.6"/>
+<path d="M 817 402 H 1159 Q 1168 402 1168 411 V 439 H 808 V 411 Q 808 402 817 402 Z" fill="#46586a"/>
+<circle cx="828" cy="420.5" r="11" fill="#ffffff"/>
+<text x="828" y="424.5" text-anchor="middle" font-size="12" font-weight="bold" fill="#46586a" font-family="Verdana, Arial, Helvetica, sans-serif">8</text>
+<text x="998" y="428" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#ffffff" font-family="Verdana, Arial, Helvetica, sans-serif">/admin/auditoria</text>
+<text x="826" y="466" font-size="13" fill="#17222e" font-family="Verdana, Arial, Helvetica, sans-serif">Quem fez o quê e quando</text>
+<text x="826" y="485" font-size="13" fill="#17222e" font-family="Verdana, Arial, Helvetica, sans-serif">Filtro por ação / data</text>
+<text x="826" y="504" font-size="13" fill="#17222e" font-family="Verdana, Arial, Helvetica, sans-serif">Limite de 50 + IP</text>
+</g>
+<line x1="36" y1="540" x2="1164" y2="540" stroke="#c9d2dc" stroke-width="1"/>
+<text x="36" y="576" font-size="11.5" font-weight="bold" letter-spacing="1.5" fill="#5a6b7c" font-family="Verdana, Arial, Helvetica, sans-serif">LEGENDA</text>
+<g transform="translate(132,564)">
+<rect x="0" y="0" width="26" height="13" rx="2.5" fill="#ffffff" stroke="#245a8f" stroke-width="1.3"/>
+<text x="36" y="11.5" font-size="11.5" fill="#17222e" font-family="Verdana, Arial, Helvetica, sans-serif">Rota pública</text>
+<rect x="141" y="0" width="26" height="13" rx="2.5" fill="#eef6ee" stroke="#2e7d46" stroke-width="1.3"/>
+<text x="177" y="11.5" font-size="11.5" fill="#17222e" font-family="Verdana, Arial, Helvetica, sans-serif">Sucesso</text>
+<rect x="250" y="0" width="26" height="13" rx="2.5" fill="#fdf6e1" stroke="#8a6d1a" stroke-width="1.3"/>
+<text x="286" y="11.5" font-size="11.5" fill="#17222e" font-family="Verdana, Arial, Helvetica, sans-serif">Área admin (sessão)</text>
+<rect x="436" y="0" width="26" height="13" rx="2.5" fill="#ffffff" stroke="#46586a" stroke-width="1.3"/>
+<text x="472" y="11.5" font-size="11.5" fill="#17222e" font-family="Verdana, Arial, Helvetica, sans-serif">Gestão e auditoria</text>
 </g>
 </svg>
