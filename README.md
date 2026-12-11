@@ -28,6 +28,10 @@ O formulário de cadastro de clínicas é composto por 5 etapas estruturadas (ve
 4. **Equipamentos**: Coleta os dados de equipamentos e dispositivos (Tipo, Marca, Modelo e Número de Série opcional — vazio vira `S/N`).
 5. **Confirmações**: Ciência dos requisitos do PC, ciência dos problemas em PCs fracos e autorização LGPD de uso dos dados (3 aceites obrigatórios + leitura automática do aparelho como indício).
 
+![Fluxo do wizard de cadastro em 5 etapas](docs/fluxos/img/wizard-fluxo.svg)
+
+O diagrama acima resume as etapas; o passo a passo detalhado está em [`docs/fluxos/wizard.md`](docs/fluxos/wizard.md).
+
 ---
 
 ## Funcionalidades principais
@@ -40,6 +44,12 @@ O formulário de cadastro de clínicas é composto por 5 etapas estruturadas (ve
 - **Auditoria (audit logs)**: Registro inalterável de todas as ações administrativas executadas por qualquer administrador (autenticações, criações, aprovações, rejeições e exclusões), com IP e detalhes relevantes.
 - **Rotinas de backup**: Scripts (`backup.sh` e `restore.sh`) para compactar o arquivo SQLite e a pasta de uploads, com retenção automática de 30 dias.
 - **Branding dinâmico e modo escuro**: Suporte a tema escuro/claro via Tailwind CSS v4, com personalização de logotipos e papéis de parede em runtime na pasta `data/branding` (com fallback `public/branding`).
+
+![Aprovação da submissão e integração Jira (fail-open)](docs/fluxos/img/aprovacao-jira.svg)
+
+O diagrama acima resume a decisão de aprovar/rejeitar e o retry; o detalhe do conteúdo do card está em [`docs/fluxos/aprovacao.md`](docs/fluxos/aprovacao.md). As regras de validação mais sensíveis (exames, CPF/CNPJ, uploads, LGPD) estão em [`docs/fluxos/regras.md`](docs/fluxos/regras.md):
+
+![Regras de negócio](docs/fluxos/img/regras-negocio.svg)
 
 ---
 
@@ -143,6 +153,12 @@ zsc-formularios/
 ├── bitbucket-pipelines.yml # CI: lint + build + testes + build/push Docker
 └── data/uploads/         # Diretório de uploads (fora do public/, por LGPD)
 ```
+
+![Arquitetura e dados (visão de deploy)](docs/fluxos/img/arquitetura-dados.svg)
+
+O diagrama acima resume camadas, banco, arquivos, CI e limites; o detalhamento técnico está em [`docs/fluxos/arquitetura.md`](docs/fluxos/arquitetura.md). O mapa de telas (público × admin) está em [`docs/fluxos/telas.md`](docs/fluxos/telas.md):
+
+![Mapa de telas e estados](docs/fluxos/img/telas-estados.svg)
 
 ---
 
