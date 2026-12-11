@@ -47,11 +47,11 @@ export interface Branding {
 
 export function getBranding(): Branding {
   return {
-    logoLight: resolve('eitati-logo-light'),
-    logoDark: resolve('eitati-logo-dark'),
-    wallpaperLight: `url('${resolve('eitati-light-wallpaper')}')`,
-    wallpaperDark: `url('${resolve('eitati-dark-wallpaper')}')`,
-    iconLight: resolve('eitati-icon-light'),
-    iconDark: resolve('eitati-icon-dark'),
+    logoLight: resolve('zsc-logo-light'),
+    logoDark: resolve('zsc-logo-dark'),
+    wallpaperLight: `url('${resolve('zsc-light-wallpaper')}')`,
+    wallpaperDark: `url('${resolve('zsc-dark-wallpaper')}')`,
+    iconLight: resolve('zsc-icon-light'),
+    iconDark: resolve('zsc-icon-dark'),
   }
 }

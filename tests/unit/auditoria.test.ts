@@ -20,7 +20,7 @@ describe('listarAuditoria', () => {
     await prisma.user.upsert({
       where: { id: 'outro-user' },
       update: {},
-      create: { id: 'outro-user', name: 'Outro', email: 'outro@eitati.com', emailVerified: true },
+      create: { id: 'outro-user', name: 'Outro', email: 'outro@exemplo.com', emailVerified: true },
     })
   })
 

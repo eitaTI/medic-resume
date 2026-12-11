@@ -34,9 +34,9 @@ async function limpar() {
 describe('GET /api/branding', () => {
   it('serve arquivo de override (data/branding)', async () => {
     await fs.mkdir(BRAND_DIR, { recursive: true })
-    await fs.writeFile(path.join(BRAND_DIR, 'eitati-logo-light.png'), Buffer.from([1, 2, 3]))
+    await fs.writeFile(path.join(BRAND_DIR, 'zsc-logo-light.png'), Buffer.from([1, 2, 3]))
     const r = await GET(new Request('http://localhost'), {
-      params: Promise.resolve({ path: ['eitati-logo-light.png'] }),
+      params: Promise.resolve({ path: ['zsc-logo-light.png'] }),
     })
     expect(r.status).toBe(200)
     expect(r.headers.get('Content-Type')).toBe('image/png')
@@ -45,7 +45,7 @@ describe('GET /api/branding', () => {
 
   it('rejeita extensão não suportada (400)', async () => {
     const r = await GET(new Request('http://localhost'), {
-      params: Promise.resolve({ path: ['eitati-logo-light.txt'] }),
+      params: Promise.resolve({ path: ['zsc-logo-light.txt'] }),
     })
     expect(r.status).toBe(400)
   })
@@ -59,7 +59,7 @@ describe('GET /api/branding', () => {
 
   it('rejeita ".." no nome do arquivo (400)', async () => {
     const r = await GET(new Request('http://localhost'), {
-      params: Promise.resolve({ path: ['eitati-logo-light..png'] }),
+      params: Promise.resolve({ path: ['zsc-logo-light..png'] }),
     })
     expect(r.status).toBe(400)
   })
@@ -93,7 +93,7 @@ describe('POST /api/branding/upload', () => {
   it('faz upload válido de slot', async () => {
     const r = await POST(req(buildMultipart('logo-light', 'logo.png', 'image/png', Buffer.from([9, 8, 7]))))
     expect(r.status).toBe(200)
-    await expect(fs.readFile(path.join(BRAND_DIR, 'eitati-logo-light.png'))).resolves.toEqual(
+    await expect(fs.readFile(path.join(BRAND_DIR, 'zsc-logo-light.png'))).resolves.toEqual(
       Buffer.from([9, 8, 7]),
     )
   })
@@ -123,7 +123,7 @@ describe('DELETE /api/branding', () => {
   afterAll(limpar)
 
   it('remove um slot', async () => {
-    await fs.writeFile(path.join(BRAND_DIR, 'eitati-logo-light.png'), Buffer.from([1]))
+    await fs.writeFile(path.join(BRAND_DIR, 'zsc-logo-light.png'), Buffer.from([1]))
     const r = await DELETE(
       new Request('http://localhost', { method: 'DELETE', body: JSON.stringify({ slot: 'logo-light' }) }),
     )
@@ -132,8 +132,8 @@ describe('DELETE /api/branding', () => {
   })
 
   it('reseta todos os slots', async () => {
-    await fs.writeFile(path.join(BRAND_DIR, 'eitati-logo-dark.png'), Buffer.from([1]))
-    await fs.writeFile(path.join(BRAND_DIR, 'eitati-icon-light.png'), Buffer.from([1]))
+    await fs.writeFile(path.join(BRAND_DIR, 'zsc-logo-dark.png'), Buffer.from([1]))
+    await fs.writeFile(path.join(BRAND_DIR, 'zsc-icon-light.png'), Buffer.from([1]))
     const r = await DELETE(new Request('http://localhost', { method: 'DELETE', body: JSON.stringify({}) }))
     expect(r.status).toBe(200)
     await expect(fs.readdir(BRAND_DIR)).resolves.toEqual([])

@@ -175,10 +175,10 @@ playwright.config.ts
 
 ## 6. CI
 
-`.github/workflows/test.yml`: checkout → `pnpm install` → gera `.env`/`.env.test`
-a partir de `.env.example` → `pnpm lint` → `pnpm build` → `pnpm test` (Vitest) →
-`playwright install --with-deps` → `pnpm test:e2e`. O workflow de Docker
-(`build.yml`) permanece inalterado.
+`bitbucket-pipelines.yml` (etapa `test`): clone → `pnpm install` → gera
+`.env`/`.env.test` a partir de `.env.example` → `pnpm lint` → `pnpm build` →
+`pnpm test` (Vitest) → `playwright install --with-deps` → `pnpm test:e2e`.
+A etapa `docker` publica a imagem no registry interno a cada push em `main`.
 
 ## 7. Teste live do Jira (criação real de card)
 

@@ -5,11 +5,11 @@ Guia para contribuir com o projeto.
 ## Setup
 
 ```bash
-git clone <seu-fork> && cd medic-resume
+git clone <repo> && cd zsc-formularios
 pnpm install
 cp .env.example .env
 pnpm prisma migrate dev
-pnpm prisma db seed          # admin@eitati.com / admin123
+pnpm prisma db seed          # admin@exemplo.com / admin123
 pnpm dev                     # http://localhost:3000
 ```
 
@@ -40,14 +40,14 @@ Guie-se pelos guias em `docs/dev/`:
 | [`BANCO-DE-DADOS.md`](docs/dev/BANCO-DE-DADOS.md) | Schema, queries, paginação, comandos |
 | [`ESTILIZACAO.md`](docs/dev/ESTILIZACAO.md) | Tailwind v4, paleta, responsividade |
 
-## Checklist de PR
+## Checklist de Pull Request
 
 - [ ] Compila sem erros (`pnpm build`)
 - [ ] Lint passa (`pnpm lint`)
 - [ ] Testes passam (`pnpm test` + `pnpm test:e2e`)
 - [ ] Server Actions em `actions/`, componentes na pasta correta, novos passos do wizard registrados em `LABELS`, `camposPorPasso`, `irParaPassoComErro`, banner cross-step e `defaultValues`
 - [ ] Documentação atualizada se necessário
-- [ ] PR com descrição clara do que foi feito
+- [ ] Pull request com descrição clara do que foi feito
 
 ## Contrato dos helpers E2E (`tests/e2e/helpers.ts`)
 

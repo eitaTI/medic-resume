@@ -49,7 +49,7 @@ describe.skipIf(!deveRodar)('Jira live (criação real de card)', () => {
     const clinica: ClinicaParaJira = {
       id: 0,
       nomeEmpresa: 'Empresa Teste LTDA',
-      nomeClinica: 'TESTE medic-resume (automatico)',
+      nomeClinica: 'TESTE zsc-formularios (automatico)',
       nomeTitular: 'Titular Teste',
       emailTitular: 'teste@example.com',
       celularTitular: '11999990000',

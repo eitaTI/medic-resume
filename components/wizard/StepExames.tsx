@@ -23,7 +23,7 @@ export function StepExames() {
           rows={3}
           {...register('cabecalhoLaudo')}
           className={`w-full px-3 py-2 border rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none resize-none dark:bg-gray-800 dark:text-gray-100 dark:border-gray-600 ${errors.cabecalhoLaudo ? 'border-red-500' : 'border-gray-300'}`}
-          placeholder="Ex: Clínica Médica de Gastro EitaTI, Dr. João Silva - CRM 1234..."
+          placeholder="Ex: Clínica Modelo, Dr. João Silva - CRM 1234..."
         />
         {errors.cabecalhoLaudo && (
           <p className="text-red-500 text-xs mt-1" role="alert">{errors.cabecalhoLaudo.message}</p>

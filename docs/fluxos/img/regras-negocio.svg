@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="700" viewBox="0 0 1080 700" role="img" aria-label="Árvore de regras de negócio (validações que mais geram dúvida)">
+<title>Árvore de regras de negócio (validações que mais geram dúvida)</title>
+<rect x="0" y="0" width="1080" height="700" rx="16" fill="#f6f8fa"/>
+<text x="24" y="38" font-size="20" font-weight="bold" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">Árvore de regras de negócio (validações que mais geram dúvida)</text>
+<g>
+<rect x="24" y="80" width="320" height="200" rx="12" fill="#ddf4ff" stroke="#0969da" stroke-width="2"/>
+<path d="M 36 80 H 332 Q 344 80 344 92 V 111 H 24 V 92 Q 24 80 36 80 Z" fill="#0969da"/>
+<text x="184" y="102" text-anchor="middle" font-size="13" font-weight="bold" fill="#ffffff" font-family="Segoe UI, Verdana, Arial, sans-serif">CPF × CNPJ</text>
+<text x="184" y="125" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">Sem CNPJ válido: CPF com 11</text>
+<text x="184" y="139" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">dígitos (zeros = não informado).</text>
+<text x="184" y="153" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">Com CNPJ: CPF opcional.</text>
+</g>
+<g>
+<rect x="368" y="80" width="320" height="200" rx="12" fill="#fff8c5" stroke="#9a6700" stroke-width="2"/>
+<path d="M 380 80 H 676 Q 688 80 688 92 V 111 H 368 V 92 Q 368 80 380 80 Z" fill="#9a6700"/>
+<text x="528" y="102" text-anchor="middle" font-size="13" font-weight="bold" fill="#ffffff" font-family="Segoe UI, Verdana, Arial, sans-serif">PJ sem Nome Fantasia</text>
+<text x="528" y="125" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">Busca de CNPJ falhou? Cliente</text>
+<text x="528" y="139" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">preenche manual — nunca</text>
+<text x="528" y="153" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">trava sem mensagem.</text>
+</g>
+<g>
+<rect x="712" y="80" width="320" height="200" rx="12" fill="#dafbe1" stroke="#1a7f37" stroke-width="2"/>
+<path d="M 724 80 H 1020 Q 1032 80 1032 92 V 111 H 712 V 92 Q 712 80 724 80 Z" fill="#1a7f37"/>
+<text x="872" y="102" text-anchor="middle" font-size="13" font-weight="bold" fill="#ffffff" font-family="Segoe UI, Verdana, Arial, sans-serif">Vendedor / Processo</text>
+<text x="872" y="125" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">Selects via</text>
+<text x="872" y="139" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">/api/opcoes-cadastro.</text>
+<text x="872" y="153" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">“Outros” exige nome livre.</text>
+<text x="872" y="167" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">Servidor confere pertinência.</text>
+</g>
+<g>
+<rect x="24" y="330" width="320" height="200" rx="12" fill="#ffebe9" stroke="#cf222e" stroke-width="2"/>
+<path d="M 36 330 H 332 Q 344 330 344 342 V 361 H 24 V 342 Q 24 330 36 330 Z" fill="#cf222e"/>
+<text x="184" y="352" text-anchor="middle" font-size="13" font-weight="bold" fill="#ffffff" font-family="Segoe UI, Verdana, Arial, sans-serif">Usuários únicos</text>
+<text x="184" y="375" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">Uma pessoa = um cadastro.</text>
+<text x="184" y="389" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">Nomes iguais (normalizados)</text>
+<text x="184" y="403" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">são rejeitados com erro.</text>
+</g>
+<g>
+<rect x="368" y="330" width="320" height="200" rx="12" fill="#ddf4ff" stroke="#0969da" stroke-width="2"/>
+<path d="M 380 330 H 676 Q 688 330 688 342 V 361 H 368 V 342 Q 368 330 380 330 Z" fill="#0969da"/>
+<text x="528" y="352" text-anchor="middle" font-size="13" font-weight="bold" fill="#ffffff" font-family="Segoe UI, Verdana, Arial, sans-serif">Uploads</text>
+<text x="528" y="375" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">Arquivo ≤ 10 MB (cliente +</text>
+<text x="528" y="389" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">servidor). Submissão ≤ 35 MB</text>
+<text x="528" y="403" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">(bodySizeLimit 35mb).</text>
+</g>
+<g>
+<rect x="712" y="330" width="320" height="200" rx="12" fill="#dafbe1" stroke="#1a7f37" stroke-width="2"/>
+<path d="M 724 330 H 1020 Q 1032 330 1032 342 V 361 H 712 V 342 Q 712 330 724 330 Z" fill="#1a7f37"/>
+<text x="872" y="352" text-anchor="middle" font-size="13" font-weight="bold" fill="#ffffff" font-family="Segoe UI, Verdana, Arial, sans-serif">Confirmações LGPD</text>
+<text x="872" y="375" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">3 aceites obrigatórios.</text>
+<text x="872" y="389" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">pcInfo é indício automático,</text>
+<text x="872" y="403" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">não prova — vai no JSON.</text>
+</g>
+<g>
+<rect x="24" y="590" width="1032" height="80" rx="12" fill="#f6f8fa" stroke="#57606a" stroke-width="2"/>
+<path d="M 36 590 H 1044 Q 1056 590 1056 602 V 621 H 24 V 602 Q 24 590 36 590 Z" fill="#57606a"/>
+<text x="540" y="612" text-anchor="middle" font-size="13" font-weight="bold" fill="#ffffff" font-family="Segoe UI, Verdana, Arial, sans-serif">Auditoria total</text>
+<text x="540" y="635" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">LOGIN · CRIAR · APROVAR · REJEITAR · EXCLUIR · RESTAURAR com userId, IP e detalhes JSON. Nada sensível vai para o git (.env, *.db e</text>
+<text x="540" y="649" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">uploads ignorados).</text>
+</g>
+</svg>

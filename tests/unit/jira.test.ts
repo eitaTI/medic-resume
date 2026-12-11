@@ -51,18 +51,18 @@ describe('criarCardJira', () => {
   })
 
   it('cria o card e retorna a chave no sucesso', async () => {
-    createIssue.mockResolvedValue({ key: 'EITATI-1' })
+    createIssue.mockResolvedValue({ key: 'zsc-1' })
     const key = await criarCardJira(clinicaBase())
-    expect(key).toBe('EITATI-1')
+    expect(key).toBe('zsc-1')
     expect(createIssue).toHaveBeenCalledTimes(1)
     const payload = createIssue.mock.calls[0][0]
     expect(payload.fields.summary).toContain('Clínica Teste')
-    expect(payload.fields.project.key).toBe(process.env.JIRA_PROJECT_KEY || 'EITATI')
+    expect(payload.fields.project.key).toBe(process.env.JIRA_PROJECT_KEY || 'ZSCAN')
     expect(Array.isArray(payload.fields.description.content)).toBe(true)
   })
 
   it('inclui os títulos das seções dos exames na descrição', async () => {
-    createIssue.mockResolvedValue({ key: 'EITATI-3' })
+    createIssue.mockResolvedValue({ key: 'zsc-3' })
     await criarCardJira(
       clinicaBase({ exames: [{ nome: 'Raio-X de Tórax', topicos: 'Tórax - Pulmão - Conclusão' }] }),
     )
@@ -74,7 +74,7 @@ describe('criarCardJira', () => {
   })
 
   it('inclui vendedor, tipo de processo e labels de controle', async () => {
-    createIssue.mockResolvedValue({ key: 'EITATI-5' })
+    createIssue.mockResolvedValue({ key: 'zsc-5' })
     await criarCardJira(clinicaBase({}))
     const payload = createIssue.mock.calls[0][0]
     const textos = (payload.fields.description.content as { content: { text: string }[] }[])
@@ -89,7 +89,7 @@ describe('criarCardJira', () => {
   })
 
   it('mostra S/N quando o equipamento não tem série', async () => {
-    createIssue.mockResolvedValue({ key: 'EITATI-6' })
+    createIssue.mockResolvedValue({ key: 'zsc-6' })
     await criarCardJira(clinicaBase({ dispositivos: [{ tipo: 'U', marca: 'M', modelo: 'X', numeroSerie: null }] }))
     const payload = createIssue.mock.calls[0][0]
     const textos = (payload.fields.description.content as { content: { text: string }[] }[])
@@ -99,7 +99,7 @@ describe('criarCardJira', () => {
   })
 
   it('inclui o marcador de modelo padrão quando sem laudo e sem tópicos', async () => {
-    createIssue.mockResolvedValue({ key: 'EITATI-7' })
+    createIssue.mockResolvedValue({ key: 'zsc-7' })
     await criarCardJira(
       clinicaBase({ exames: [{ nome: 'Colonoscopia', usarModeloPadrao: true }] }),
     )
@@ -111,7 +111,7 @@ describe('criarCardJira', () => {
   })
 
   it('inclui confirmações e leitura do PC na descrição', async () => {
-    createIssue.mockResolvedValue({ key: 'EITATI-8' })
+    createIssue.mockResolvedValue({ key: 'zsc-8' })
     await criarCardJira(
       clinicaBase({
         confirmacoes: {
@@ -137,7 +137,7 @@ describe('criarCardJira', () => {
   })
 
   it('anexa arquivos existentes e ignora inexistentes sem quebrar', async () => {
-    createIssue.mockResolvedValue({ key: 'EITATI-2' })
+    createIssue.mockResolvedValue({ key: 'zsc-2' })
     addAttachment.mockResolvedValue({})
     const logo = path.join('tests', 'fixtures', 'logo.png')
     await criarCardJira(clinicaBase({ logoPath: logo, medicos: [{ nome: 'Dr', documento: '1', email: 'a@b.com', tipo: 'examinador', assinaturaPath: logo }] }))
@@ -149,7 +149,7 @@ describe('criarCardJira', () => {
   })
 
   it('inclui o nome do arquivo no marcador de laudo anexo', async () => {
-    createIssue.mockResolvedValue({ key: 'EITATI-4' })
+    createIssue.mockResolvedValue({ key: 'zsc-4' })
     await criarCardJira(
       clinicaBase({ exames: [{ nome: 'Colonoscopia', laudoPath: 'data/uploads/x/laudos/abc.pdf', topicos: 'A - B' }] }),
     )

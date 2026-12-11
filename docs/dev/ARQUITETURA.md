@@ -20,7 +20,7 @@ O projeto é uma aplicação **Next.js 16 (App Router)** que funciona como um si
 ## Estrutura de Pastas
 
 ```
-medic-resume/
+zsc-formularios/
 ├── app/                    # Rotas (App Router)
 │   ├── layout.tsx          # Layout raiz
 │   ├── page.tsx            # Página inicial

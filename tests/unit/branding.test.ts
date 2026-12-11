@@ -43,8 +43,8 @@ describe('getBranding (lib)', () => {
 
   it('resolve override de data/branding com versão (mtime)', async () => {
     await fs.mkdir(BRAND_DIR, { recursive: true })
-    await fs.writeFile(path.join(BRAND_DIR, 'eitati-logo-light.png'), Buffer.from('x'))
-    expect(getBranding().logoLight).toMatch(/^\/api\/branding\/v\d+\/eitati-logo-light\.png$/)
+    await fs.writeFile(path.join(BRAND_DIR, 'zsc-logo-light.png'), Buffer.from('x'))
+    expect(getBranding().logoLight).toMatch(/^\/api\/branding\/v\d+\/zsc-logo-light\.png$/)
     await limparBrand()
   })
 
@@ -78,15 +78,15 @@ describe('actions/branding', () => {
   })
 
   it('restaurarBrandingSlot remove o arquivo do slot', async () => {
-    await fs.writeFile(path.join(BRAND_DIR, 'eitati-logo-light.png'), Buffer.from('x'))
+    await fs.writeFile(path.join(BRAND_DIR, 'zsc-logo-light.png'), Buffer.from('x'))
     const r = await restaurarBrandingSlot('logo-light')
     expect(r).toEqual({ sucesso: true })
     await expect(fs.readdir(BRAND_DIR)).resolves.toEqual([])
   })
 
   it('restaurarBrandingPadrao limpa todos os arquivos', async () => {
-    await fs.writeFile(path.join(BRAND_DIR, 'eitati-logo-dark.png'), Buffer.from('x'))
-    await fs.writeFile(path.join(BRAND_DIR, 'eitati-icon-light.png'), Buffer.from('x'))
+    await fs.writeFile(path.join(BRAND_DIR, 'zsc-logo-dark.png'), Buffer.from('x'))
+    await fs.writeFile(path.join(BRAND_DIR, 'zsc-icon-light.png'), Buffer.from('x'))
     const r = await restaurarBrandingPadrao()
     expect(r).toEqual({ sucesso: true })
     await expect(fs.readdir(BRAND_DIR)).resolves.toEqual([])

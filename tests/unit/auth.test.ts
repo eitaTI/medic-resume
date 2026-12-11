@@ -26,10 +26,10 @@ describe('login (ação pública)', () => {
 
   it('retorna sucesso e registra LOGIN quando credenciais válidas', async () => {
     vi.mocked(auth.api.signInEmail).mockResolvedValue({
-      user: { id: 'u1', name: 'Admin', email: 'admin@eitati.com' },
+      user: { id: 'u1', name: 'Admin', email: 'admin@exemplo.com' },
     } as any)
     const fd = new FormData()
-    fd.set('email', 'admin@eitati.com')
+    fd.set('email', 'admin@exemplo.com')
     fd.set('senha', 'admin123')
     const r = await login(fd)
     expect(r).toEqual({ sucesso: true })
@@ -41,7 +41,7 @@ describe('login (ação pública)', () => {
   it('retorna erro genérico quando signInEmail falha', async () => {
     vi.mocked(auth.api.signInEmail).mockRejectedValue(new Error('invalid'))
     const fd = new FormData()
-    fd.set('email', 'admin@eitati.com')
+    fd.set('email', 'admin@exemplo.com')
     fd.set('senha', 'errada')
     const r = await login(fd)
     expect(r).toEqual({ erro: 'Credenciais inválidas' })

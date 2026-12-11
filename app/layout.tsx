@@ -7,8 +7,8 @@ import { getBranding } from "@/lib/branding";
 export const dynamic = 'force-dynamic'
 
 export const metadata: Metadata = {
-  title: "Medic Resume",
-  description: "Medic Resume - Next.js Application",
+  title: "Zsc Formulários",
+  description: "Zsc Formulários - cadastro de clínicas e integração com o ecossistema Zscan",
 };
 
 export default function RootLayout({
@@ -34,7 +34,7 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{
             __html: `
               try {
-                var theme = localStorage.getItem('medic-resume-tema');
+                var theme = localStorage.getItem('zsc-formularios-tema');
                 if (theme === 'escuro' || (!theme && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
                   document.documentElement.classList.add('dark');
                 }

@@ -4,7 +4,7 @@ import { useEffect, useRef } from 'react'
 import type { UseFormWatch, UseFormReset } from 'react-hook-form'
 import type { FormularioValues } from '@/lib/validacoes'
 
-const DRAFT_KEY = 'medic-resume-draft'
+const DRAFT_KEY = 'zsc-formularios-draft'
 
 export function useDraftPersistence(watch: UseFormWatch<FormularioValues>, reset: UseFormReset<FormularioValues>) {
   const restored = useRef(false)

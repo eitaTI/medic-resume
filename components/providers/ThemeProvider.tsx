@@ -14,7 +14,7 @@ interface ThemeContextValue {
 
 const ThemeContext = createContext<ThemeContextValue | undefined>(undefined)
 
-const CHAVE = 'medic-resume-tema'
+const CHAVE = 'zsc-formularios-tema'
 
 function getTema(): Tema {
   if (typeof window === 'undefined') return 'claro'

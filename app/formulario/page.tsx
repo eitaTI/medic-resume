@@ -218,7 +218,7 @@ export default function FormularioPage() {
           <div className="bg-white/80 dark:bg-gray-900/80 backdrop-blur-sm rounded-2xl shadow-sm border border-gray-200 dark:border-gray-800 p-6 sm:p-8 text-center">
             <Image
               src={branding.logoLight}
-              alt="EitaTI"
+              alt="Logotipo da clínica"
               width={93}
               height={40}
               className="block dark:hidden mx-auto mb-6"
@@ -226,7 +226,7 @@ export default function FormularioPage() {
             />
             <Image
               src={branding.logoDark}
-              alt="EitaTI"
+              alt="Logotipo da clínica"
               width={93}
               height={40}
               className="hidden dark:block mx-auto mb-6"
@@ -276,7 +276,7 @@ export default function FormularioPage() {
             <div className="flex items-center gap-4 shrink-0">
               <Image
               src={branding.logoLight}
-              alt="EitaTI"
+              alt="Logotipo da clínica"
               width={93}
               height={40}
               className="block dark:hidden"
@@ -284,7 +284,7 @@ export default function FormularioPage() {
             />
               <Image
               src={branding.logoDark}
-              alt="EitaTI"
+              alt="Logotipo da clínica"
               width={93}
               height={40}
               className="hidden dark:block"

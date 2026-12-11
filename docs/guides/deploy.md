@@ -1,6 +1,6 @@
 # Deploy — Produção com Docker
 
-Como subir o **EitaTI Formulário** em produção com Docker Compose. É um app
+Como subir o **Zsc Formulários** em produção com Docker Compose. É um app
 Next.js 16 que roda via `next start`; as migrações e o seed do admin rodam
 automaticamente na inicialização (`scripts/start.sh`).
 
@@ -14,7 +14,7 @@ Um único serviço `app`. O gerenciamento do container pode ser feito de duas fo
 
 | Modo | Quando usar | O que acontece |
 |------|-------------|------------------|
-| **A — Imagem do GHCR (Deploy Simplificado)** | VPS / Produção (sem build) | Baixa apenas o `docker-compose.yml` e roda a imagem já compilada no CI, sem necessidade de clonar o repositório |
+| **A — Imagem do pipeline (Deploy Simplificado)** | VPS / Produção (sem build) | Baixa apenas o `docker-compose.yml` e roda a imagem já compilada no pipeline, sem necessidade de clonar o repositório |
 | **B — Build local** | Máquina local / Desenvolvimento | Clona o repositório completo e constrói a imagem localmente a partir do `Dockerfile` utilizando o `docker-compose.local.yml` |
 
 A imagem (seja local ou do CI) é `node:24-alpine` com o `node_modules` completo.
@@ -28,16 +28,13 @@ Volumes persistidos (não remova ou perderá submissões e arquivos):
 | `uploads`     | arquivos enviados (`/app/data/uploads`) |
 | `sqlite-data` | banco SQLite (`/data/db/prod.db`)      |
 
-## Modo A — Imagem do GHCR (Deploy Simplificado)
+## Modo A — Imagem do pipeline (Deploy Simplificado)
 
-Ideal para servidores de produção/VPS limitados. Você **não precisa clonar todo o repositório**. Basta baixar o arquivo de configuração `docker-compose.yml` diretamente e subir o container. A imagem oficial é **buildada no CI** (GitHub Actions, workflow `.github/workflows/build.yml`) a cada push em `main` e publicada no GitHub Container Registry (GHCR) como `ghcr.io/eitati/medic-resume:latest`.
+Ideal para servidores de produção/VPS limitados. Você **não precisa clonar todo o repositório**. Basta usar o arquivo `docker-compose.yml` e a imagem publicada pelo pipeline (`bitbucket-pipelines.yml`, etapa `docker`) a cada push em `main`.
 
 Na sua VPS ou servidor de produção:
 
-1. Baixe o arquivo de configuração `docker-compose.yml`:
-   ```bash
-   curl -sSL https://raw.githubusercontent.com/eitati/medic-resume/main/docker-compose.yml -o docker-compose.yml
-   ```
+1. Obtenha o arquivo `docker-compose.yml` na raiz do repositório (página **Source** do Bitbucket ou `git archive`). Coloque-o na VPS junto ao `.env`.
 
 2. (Opcional) Crie um arquivo `.env` no mesmo diretório para customizar as variáveis de ambiente:
    ```bash
@@ -52,10 +49,7 @@ Na sua VPS ou servidor de produção:
    docker compose up -d
    ```
 
-> A imagem precisa estar **pública** no GHCR para `pull` sem `docker login`.
-> O GHCR cria o pacote como privado por padrão: após o primeiro build, vá em
-> *repo → Packages → medic-resume → Package settings → Change visibility → Public*.
-> (Uma vez público, novos builds continuam públicos.)
+> A imagem é publicada no registry configurado nas variáveis do repositório (`DOCKER_REGISTRY`/`DOCKER_IMAGE`). Garanta que o host de produção tenha `docker login` com credenciais de leitura antes do primeiro `pull`.
 
 Verifique a saúde:
 
@@ -71,15 +65,15 @@ Ideal para desenvolvedores que querem subir a aplicação construindo a imagem D
 Neste modo, você precisará clonar o repositório completo e utilizar o arquivo de configuração local dedicado:
 
 ```bash
-# Clone o repositório e acesse a pasta
-git clone https://github.com/eitati/medic-resume.git
-cd medic-resume
+# Clone o repositório e acesse a pasta (SSH)
+git clone git@ssh.bitbucket.org:projetos_internos/zsc_formularios.git
+cd zsc-formularios
 
 # Suba os containers construindo a imagem localmente
 docker compose -f docker-compose.local.yml up -d --build
 ```
 
-Isso fará com que o Docker utilize o arquivo `docker-compose.local.yml`, que aponta para o `Dockerfile` local, para construir a imagem `medic-resume:local` e subir o serviço em ambiente de desenvolvimento/teste.
+Isso fará com que o Docker utilize o arquivo `docker-compose.local.yml`, que aponta para o `Dockerfile` local, para construir a imagem `zsc-formularios:local` e subir o serviço em ambiente de desenvolvimento/teste.
 
 ## Variáveis de ambiente
 
@@ -98,7 +92,7 @@ BETTER_AUTH_SECRET=<seu-segredo-de-32-chars>
 JIRA_BASE_URL=https://sua-empresa.atlassian.net
 JIRA_EMAIL=seu-email@empresa.com
 JIRA_API_TOKEN=seu_token_aqui
-JIRA_PROJECT_KEY=EITATI
+JIRA_PROJECT_KEY=ZSCAN
 ```
 
 > O `.env.example` traz também `JIRA_ISSUE_TYPE` e `JIRA_LABELS`. Estes **são** lidos em runtime pela aplicação (via `lib/jira.ts`) quando presentes no `.env` carregado pelo compose — apenas `DATABASE_URL` é sobrescrito pelo compose (forçado para o volume de banco).
@@ -114,7 +108,7 @@ túnel for o único ingress.
 
 O sistema permite personalizar logotipos, papéis de parede e ícones **sem rebuild da imagem**.
 Os assets são servidos a partir do volume `branding` (privado, fora do `public/`), com fallback
-automático para os defaults EitaTI gravados na imagem.
+automático para os padrões gravados na imagem.
 
 ### Via painel administrativo (recomendado para o cliente)
 
@@ -133,7 +127,7 @@ Para operadores com acesso ao servidor:
 
 ```bash
 # Copiar o novo logo (manter o mesmo nome de arquivo!)
-docker compose cp ./novo-logo-light.png app:/app/data/branding/eitati-logo-light.png
+docker compose cp ./novo-logo-light.png app:/app/data/branding/zsc-logo-light.png
 
 # Verificar os arquivos no volume
 docker compose exec app ls -la /app/data/branding/
@@ -143,7 +137,7 @@ docker compose exec app sh -c "rm -f /app/data/branding/*"
 ```
 
 > **Importante:** os nomes de arquivo devem ser mantidos — o sistema resolve por prefixo
-> (`eitati-logo-light`, `eitati-logo-dark`, etc.). Se renomear, o fallback para o default
+> (`zsc-logo-light`, `zsc-logo-dark`, etc.). Se renomear, o fallback para o default
 > será ativado automaticamente.
 
 ## Backup e restauração
@@ -176,11 +170,11 @@ Detalhes do banco: [`docs/dev/BANCO-DE-DADOS.md`](../../docs/dev/BANCO-DE-DADOS.
 
 **Modo A (Simplificado):**
 
-Para atualizar a imagem para a versão mais recente do GHCR (ou caso queira baixar um novo `docker-compose.yml` atualizado):
+Para atualizar para a imagem mais recente publicada pelo pipeline (ou sincronizar um novo `docker-compose.yml` a partir da branch `main` do Bitbucket):
 
 ```bash
-# Opcional: Atualizar o arquivo docker-compose.yml
-curl -sSL https://raw.githubusercontent.com/eitati/medic-resume/main/docker-compose.yml -o docker-compose.yml
+# Opcional: sincronizar o docker-compose.yml com a branch main
+git fetch origin main && git show origin/main:docker-compose.yml > docker-compose.yml
 
 # Atualizar a imagem e reiniciar os containers
 docker compose pull

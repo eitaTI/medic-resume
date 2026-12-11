@@ -1,7 +1,7 @@
 import path from 'node:path'
 import { expect, type Page } from '@playwright/test'
 
-export const ADMIN_EMAIL = 'admin@eitati.com'
+export const ADMIN_EMAIL = 'admin@exemplo.com'
 export const ADMIN_SENHA = 'admin123'
 
 export const FIXTURE_LOGO = path.join(__dirname, '../fixtures/logo.png')

@@ -74,7 +74,7 @@ export default function LoginPage() {
               type="email"
               name="email"
               required
-              placeholder="admin@eitati.com"
+              placeholder="admin@exemplo.com"
               disabled={isPending}
             />
 

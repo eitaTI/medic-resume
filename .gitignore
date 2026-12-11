@@ -156,6 +156,9 @@ playwright-report/
 .playwright/.playwright-mcp/
 *jira-ts/
 
+# CommandCode local (taste/memória da máquina — não versionar)
+.commandcode/
+
 # Backups gerados pelos scripts de backup
 backups/
 

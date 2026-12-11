@@ -8,12 +8,12 @@ const BRAND_DIR = path.join(process.cwd(), 'data', 'branding')
 const DEFAULT_DIR = path.join(process.cwd(), 'public', 'branding')
 
 const SLOTS: Record<string, string> = {
-  'logo-light': 'eitati-logo-light.png',
-  'logo-dark': 'eitati-logo-dark.png',
-  'wallpaper-light': 'eitati-light-wallpaper.png',
-  'wallpaper-dark': 'eitati-dark-wallpaper.png',
-  'icon-light': 'eitati-icon-light.png',
-  'icon-dark': 'eitati-icon-dark.png',
+  'logo-light': 'zsc-logo-light.png',
+  'logo-dark': 'zsc-logo-dark.png',
+  'wallpaper-light': 'zsc-light-wallpaper.png',
+  'wallpaper-dark': 'zsc-dark-wallpaper.png',
+  'icon-light': 'zsc-icon-light.png',
+  'icon-dark': 'zsc-icon-dark.png',
 }
 
 const ALLOWED_TYPES = ['image/png', 'image/jpeg', 'image/webp']

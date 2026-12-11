@@ -8,9 +8,9 @@ describe('smoke: tooling de teste', () => {
   })
 
   it('sobe o banco de teste e aplica o seed do admin', async () => {
-    const admin = await prisma.user.findUnique({ where: { email: 'admin@eitati.com' } })
+    const admin = await prisma.user.findUnique({ where: { email: 'admin@exemplo.com' } })
     expect(admin).not.toBeNull()
-    expect(admin?.email).toBe('admin@eitati.com')
+    expect(admin?.email).toBe('admin@exemplo.com')
   })
 
   it('consegue inserir e ler um registro de auditoria', async () => {

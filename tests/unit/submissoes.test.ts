@@ -88,14 +88,14 @@ describe('actions/submissoes', () => {
 
   describe('aprovarSubmissao', () => {
     it('aprova e sincroniza com Jira (sucesso)', async () => {
-      vi.mocked(criarCardJira).mockResolvedValue('EITATI-1')
+      vi.mocked(criarCardJira).mockResolvedValue('zsc-1')
       const c = await criarClinica()
       const r = await aprovarSubmissao(c.id)
-      expect(r).toMatchObject({ sucesso: true, jiraIssueKey: 'EITATI-1' })
+      expect(r).toMatchObject({ sucesso: true, jiraIssueKey: 'zsc-1' })
       const atual = await prisma.clinica.findUnique({ where: { id: c.id } })
       expect(atual?.status).toBe('APROVADA')
       expect(atual?.jiraSyncStatus).toBe('SINCRONIZADO')
-      expect(atual?.jiraIssueKey).toBe('EITATI-1')
+      expect(atual?.jiraIssueKey).toBe('zsc-1')
     })
 
     it('aprova mas marca ERRO de Jira (fail-open)', async () => {
@@ -123,10 +123,10 @@ describe('actions/submissoes', () => {
       expect(r).toEqual({ erro: 'Jira já sincronizado' })
     })
     it('sincroniza com sucesso', async () => {
-      vi.mocked(criarCardJira).mockResolvedValue('EITATI-9')
+      vi.mocked(criarCardJira).mockResolvedValue('zsc-9')
       const c = await criarClinica('APROVADA', 'PENDENTE')
       const r = await sincronizarJira(c.id)
-      expect(r).toMatchObject({ sucesso: true, jiraIssueKey: 'EITATI-9' })
+      expect(r).toMatchObject({ sucesso: true, jiraIssueKey: 'zsc-9' })
       const atual = await prisma.clinica.findUnique({ where: { id: c.id } })
       expect(atual?.jiraSyncStatus).toBe('SINCRONIZADO')
     })

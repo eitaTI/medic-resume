@@ -34,8 +34,8 @@ RUN mkdir -p /app/data/branding && chown -R nextjs:nodejs /app/data/branding
 RUN chmod +x scripts/*.sh
 
 # Add metadata labels
-LABEL org.opencontainers.image.source="https://github.com/eitati/medic-resume"
-LABEL org.opencontainers.image.description="EitaTI Formulário - Sistema de cadastro e integração de clínicas médicas"
+LABEL org.opencontainers.image.source="https://bitbucket.org/projetos_internos/zsc_formularios"
+LABEL org.opencontainers.image.description="Zsc Formulários - cadastro de clínicas e integração com o ecossistema Zscan"
 LABEL org.opencontainers.image.licenses=MIT
 LABEL org.opencontainers.image.version="latest"
 LABEL org.opencontainers.image.created=${BUILD_DATE:-}

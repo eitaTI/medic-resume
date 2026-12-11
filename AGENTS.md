@@ -7,7 +7,7 @@ Compact guidance for OpenCode sessions. For full context read `docs/dev/ARQUITET
 - Toolchain is pinned: `mise.toml` (`node 24`, `pnpm 11`) + `engines` in `package.json`. Always run with the project Node — `tests/setup.ts` and `lib/prisma.ts` fail fast otherwise (better-sqlite3 ABI 137).
 - Tests: Vitest (unit/api) via `pnpm test` / `pnpm test:unit` (parallel, one `test-w<id>.db` per worker), Playwright e2e via `pnpm test:e2e` (external network mocked via `page.route`, never real BrasilAPI). Live Jira test is gated by `RUN_JIRA_LIVE=1`.
 - Test CLIs run via local binaries (`tests/helpers/run.ts`) — never `pnpm exec` inside tests (breaks on Windows/mise), stdio inherited so real errors surface.
-- First-run setup: `cp .env.example .env` → `pnpm prisma migrate dev` → `pnpm prisma db seed` (seed admin: `admin@eitati.com` / `admin123`).
+- First-run setup: `cp .env.example .env` → `pnpm prisma migrate dev` → `pnpm prisma db seed` (seed admin: `admin@exemplo.com` / `admin123`).
 - Before committing: `pnpm build && pnpm lint`.
 
 ## Database (Prisma v7 + SQLite)

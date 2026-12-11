@@ -12,7 +12,7 @@ essencial para retomar contexto (o que foi feito, decisões e pendências).
 - **PR #31** (`fix/docker-workspace`, merge `10ff298`): `Dockerfile` passou a copiar
   `pnpm-workspace.yaml` no contexto — corrige build CI que falhava com
   `ERR_PNPM_LOCKFILE_CONFIG_MISMATCH` (frozen-lockfile).
-- Build GHCR `main` success; redeploy de produção com imagem `242ed...`; container
+- Build `main` success no pipeline; redeploy de produção com imagem `242ed...`; container
   healthy, `/api/health` 200, `next 16.3.8` confirmado no container.
 - Validações: `pnpm lint` 0 erros, `pnpm build` OK, 85 testes OK, `prisma generate` OK.
 - Pendência: `braces@3.0.4` ainda não existe no npm (3.0.3 é o latest) — única vuln

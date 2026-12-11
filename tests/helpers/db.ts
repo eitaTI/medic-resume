@@ -23,7 +23,7 @@ export async function resetTestDb() {
     create: {
       id: 'admin-test-id',
       name: 'Admin Teste',
-      email: 'admin-test-id@eitati.com',
+      email: 'admin-test-id@exemplo.com',
       emailVerified: true,
     },
   })
@@ -35,7 +35,7 @@ export async function resetTestDb() {
  * `better-auth.session_token=<token>` nas actions/rotas protegidas.
  */
 export async function criarSessaoAdmin(): Promise<string> {
-  const user = await prisma.user.findUnique({ where: { email: 'admin@eitati.com' } })
+  const user = await prisma.user.findUnique({ where: { email: 'admin@exemplo.com' } })
   if (!user) throw new Error('Admin de seed não encontrado. Rode resetTestDb() antes.')
 
   const token = `test-session-${randomUUID()}`

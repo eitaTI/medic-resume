@@ -88,7 +88,7 @@ pnpm lint     # Verifica ESLint
 | Comando | Quando usar |
 |---------|-------------|
 | `pnpm dev` | Durante o desenvolvimento (sempre rodando) |
-| `pnpm build` | Antes de commitar / fazer PR |
+| `pnpm build` | Antes de commitar / abrir pull request |
 | `pnpm lint` | Antes de commitar |
 | `pnpm prisma generate` | Após alterar o schema |
 | `pnpm prisma migrate dev` | Após alterar o schema |

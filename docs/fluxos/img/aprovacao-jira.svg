@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="700" viewBox="0 0 1080 700" role="img" aria-label="Aprovação da submissão e integração Jira (fail-open)">
+<title>Aprovação da submissão e integração Jira (fail-open)</title>
+<rect x="0" y="0" width="1080" height="700" rx="16" fill="#f6f8fa"/>
+<text x="24" y="38" font-size="20" font-weight="bold" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">Aprovação da submissão e integração Jira (fail-open)</text>
+<g>
+<rect x="340" y="70" width="400" height="93" rx="12" fill="#ffffff" stroke="#1f6feb" stroke-width="2"/>
+<path d="M 352 70 H 728 Q 740 70 740 82 V 101 H 340 V 82 Q 340 70 352 70 Z" fill="#1f6feb"/>
+<text x="540" y="92" text-anchor="middle" font-size="13" font-weight="bold" fill="#ffffff" font-family="Segoe UI, Verdana, Arial, sans-serif">Admin abre detalhe</text>
+<text x="540" y="115" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">Lista em /admin (filtro</text>
+<text x="540" y="129" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">PENDENTE)</text>
+<text x="540" y="143" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">→ /admin/submissao/[id]</text>
+</g>
+<line x1="540" y1="175" x2="540" y2="205" stroke="#57606a" stroke-width="2"/>
+<polygon points="540,205 531,201 531,209" fill="#57606a"/>
+<polygon points="540,205 720,260 540,315 360,260" fill="#fff8c5" stroke="#9a6700" stroke-width="2"/>
+<text x="540" y="264" text-anchor="middle" font-size="11" font-weight="bold" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">Aprovar ou rejeitar?</text>
+<line x1="360" y1="260" x2="180" y2="260" stroke="#57606a" stroke-width="2"/>
+<polygon points="180,260 171,256 171,264" fill="#57606a"/>
+<text x="276" y="254" font-size="11" font-style="italic" fill="#57606a" font-family="Segoe UI, Verdana, Arial, sans-serif">rejeita</text>
+<line x1="720" y1="260" x2="900" y2="260" stroke="#57606a" stroke-width="2"/>
+<polygon points="900,260 891,256 891,264" fill="#57606a"/>
+<text x="816" y="254" font-size="11" font-style="italic" fill="#57606a" font-family="Segoe UI, Verdana, Arial, sans-serif">aprova</text>
+<g>
+<rect x="40" y="300" width="280" height="130" rx="12" fill="#ffebe9" stroke="#cf222e" stroke-width="2"/>
+<path d="M 52 300 H 308 Q 320 300 320 312 V 331 H 40 V 312 Q 40 300 52 300 Z" fill="#cf222e"/>
+<text x="180" y="322" text-anchor="middle" font-size="13" font-weight="bold" fill="#ffffff" font-family="Segoe UI, Verdana, Arial, sans-serif">REJEITADA</text>
+<text x="180" y="345" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">Motivo obrigatório</text>
+<text x="180" y="359" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">registra auditoria REJEITAR</text>
+<text x="180" y="373" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">fim (sem Jira)</text>
+</g>
+<g>
+<rect x="760" y="300" width="280" height="150" rx="12" fill="#dafbe1" stroke="#1a7f37" stroke-width="2"/>
+<path d="M 772 300 H 1028 Q 1040 300 1040 312 V 331 H 760 V 312 Q 760 300 772 300 Z" fill="#1a7f37"/>
+<text x="900" y="322" text-anchor="middle" font-size="13" font-weight="bold" fill="#ffffff" font-family="Segoe UI, Verdana, Arial, sans-serif">APROVADA (fail-open)</text>
+<text x="900" y="345" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">Status + reviewedAt</text>
+<text x="900" y="359" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">jiraSyncStatus = PENDENTE</text>
+<text x="900" y="373" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">tenta criarCardJira()</text>
+</g>
+<line x1="900" y1="450" x2="900" y2="480" stroke="#57606a" stroke-width="2"/>
+<polygon points="900,480 891,476 891,484" fill="#57606a"/>
+<polygon points="900,480 1050,535 900,590 750,535" fill="#fff8c5" stroke="#9a6700" stroke-width="2"/>
+<text x="900" y="539" text-anchor="middle" font-size="11" font-weight="bold" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">Jira criou o card?</text>
+<g>
+<rect x="700" y="600" width="180" height="70" rx="12" fill="#dafbe1" stroke="#1a7f37" stroke-width="2"/>
+<path d="M 712 600 H 868 Q 880 600 880 612 V 631 H 700 V 612 Q 700 600 712 600 Z" fill="#1a7f37"/>
+<text x="790" y="622" text-anchor="middle" font-size="13" font-weight="bold" fill="#ffffff" font-family="Segoe UI, Verdana, Arial, sans-serif">SINCRONIZADO</text>
+<text x="790" y="645" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">Guarda jiraIssueKey</text>
+</g>
+<g>
+<rect x="900" y="600" width="180" height="79" rx="12" fill="#fff8c5" stroke="#9a6700" stroke-width="2"/>
+<path d="M 912 600 H 1068 Q 1080 600 1080 612 V 631 H 900 V 612 Q 900 600 912 600 Z" fill="#9a6700"/>
+<text x="990" y="622" text-anchor="middle" font-size="13" font-weight="bold" fill="#ffffff" font-family="Segoe UI, Verdana, Arial, sans-serif">ERRO (retry)</text>
+<text x="990" y="645" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">Aprovação mantida</text>
+<text x="990" y="659" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">sincronizarJira() depois</text>
+</g>
+<line x1="800" y1="535" x2="790" y2="535" stroke="#57606a" stroke-width="2"/>
+<polygon points="790,535 799,531 799,539" fill="#57606a"/>
+<text x="700" y="528" font-size="11" font-style="italic" fill="#57606a" font-family="Segoe UI, Verdana, Arial, sans-serif">sim</text>
+<line x1="1000" y1="535" x2="990" y2="535" stroke="#57606a" stroke-width="2"/>
+<polygon points="990,535 999,531 999,539" fill="#57606a"/>
+<text x="1005" y="528" font-size="11" font-style="italic" fill="#57606a" font-family="Segoe UI, Verdana, Arial, sans-serif">não</text>
+<g>
+<rect x="40" y="470" width="440" height="140" rx="12" fill="#ddf4ff" stroke="#0969da" stroke-width="2"/>
+<path d="M 52 470 H 468 Q 480 470 480 482 V 501 H 40 V 482 Q 40 470 52 470 Z" fill="#0969da"/>
+<text x="260" y="492" text-anchor="middle" font-size="13" font-weight="bold" fill="#ffffff" font-family="Segoe UI, Verdana, Arial, sans-serif">Conteúdo do card Jira</text>
+<text x="260" y="515" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">Resumo: [Tipo] Clínica aprovada: &lt;nome&gt; · descrição ADF (clínica,</text>
+<text x="260" y="529" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">confirmações, médicos, exames, equipamentos) · anexos: logo,</text>
+<text x="260" y="543" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">assinaturas, laudos + dados-cliente.json · labels: base +</text>
+<text x="260" y="557" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">vendedor-&lt;slug&gt; + tipo-&lt;slug&gt;</text>
+</g>
+</svg>

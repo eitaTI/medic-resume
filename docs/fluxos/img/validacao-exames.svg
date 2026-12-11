@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="660" viewBox="0 0 1080 660" role="img" aria-label="Regras de validação dos exames (3 caminhos exclusivos)">
+<title>Regras de validação dos exames (3 caminhos exclusivos)</title>
+<rect x="0" y="0" width="1080" height="660" rx="16" fill="#f6f8fa"/>
+<text x="24" y="38" font-size="20" font-weight="bold" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">Regras de validação dos exames (3 caminhos exclusivos)</text>
+<g>
+<rect x="390" y="70" width="300" height="90" rx="12" fill="#ffffff" stroke="#1f6feb" stroke-width="2"/>
+<path d="M 402 70 H 678 Q 690 70 690 82 V 101 H 390 V 82 Q 390 70 402 70 Z" fill="#1f6feb"/>
+<text x="540" y="92" text-anchor="middle" font-size="13" font-weight="bold" fill="#ffffff" font-family="Segoe UI, Verdana, Arial, sans-serif">Para cada exame</text>
+<text x="540" y="115" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">nome obrigatório</text>
+<text x="540" y="129" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">3 caminhos possíveis</text>
+</g>
+<line x1="540" y1="175" x2="540" y2="205" stroke="#57606a" stroke-width="2"/>
+<polygon points="540,205 531,201 531,209" fill="#57606a"/>
+<polygon points="540,205 730,260 540,315 350,260" fill="#fff8c5" stroke="#9a6700" stroke-width="2"/>
+<text x="540" y="257" text-anchor="middle" font-size="11" font-weight="bold" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">PDF OU títulos OU</text>
+<text x="540" y="271" text-anchor="middle" font-size="11" font-weight="bold" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">padrão?</text>
+<g>
+<rect x="40" y="340" width="300" height="180" rx="12" fill="#ddf4ff" stroke="#0969da" stroke-width="2"/>
+<path d="M 52 340 H 328 Q 340 340 340 352 V 371 H 40 V 352 Q 40 340 52 340 Z" fill="#0969da"/>
+<text x="190" y="362" text-anchor="middle" font-size="13" font-weight="bold" fill="#ffffff" font-family="Segoe UI, Verdana, Arial, sans-serif">Caminho A · PDF</text>
+<text x="190" y="385" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">temLaudo = true</text>
+<text x="190" y="399" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">laudo instanceof File</text>
+<text x="190" y="413" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">MIME application/pdf + nome .pdf</text>
+<text x="190" y="427" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">+ magic bytes %PDF-</text>
+<text x="190" y="441" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">cabeçalho/logo NÃO servem</text>
+</g>
+<g>
+<rect x="390" y="340" width="300" height="180" rx="12" fill="#dafbe1" stroke="#1a7f37" stroke-width="2"/>
+<path d="M 402 340 H 678 Q 690 340 690 352 V 371 H 390 V 352 Q 390 340 402 340 Z" fill="#1a7f37"/>
+<text x="540" y="362" text-anchor="middle" font-size="13" font-weight="bold" fill="#ffffff" font-family="Segoe UI, Verdana, Arial, sans-serif">Caminho B · Títulos</text>
+<text x="540" y="385" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">temTopicos = true</text>
+<text x="540" y="399" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">“Indicação - Esôfago - …”</text>
+<text x="540" y="413" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">mínimo 2 títulos</text>
+<text x="540" y="427" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">separados por “ - ”</text>
+</g>
+<g>
+<rect x="740" y="340" width="300" height="180" rx="12" fill="#fff8c5" stroke="#9a6700" stroke-width="2"/>
+<path d="M 752 340 H 1028 Q 1040 340 1040 352 V 371 H 740 V 352 Q 740 340 752 340 Z" fill="#9a6700"/>
+<text x="890" y="362" text-anchor="middle" font-size="13" font-weight="bold" fill="#ffffff" font-family="Segoe UI, Verdana, Arial, sans-serif">Caminho C · Padrão</text>
+<text x="890" y="385" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">usarModeloPadrao = true</text>
+<text x="890" y="399" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">texto livre único do sistema</text>
+<text x="890" y="413" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">NÃO combina com PDF</text>
+<text x="890" y="427" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">nem com títulos</text>
+</g>
+<line x1="350" y1="260" x2="190" y2="340" stroke="#57606a" stroke-width="2"/>
+<polygon points="190,340 200,336 198,346" fill="#57606a"/>
+<line x1="540" y1="315" x2="540" y2="340" stroke="#57606a" stroke-width="2"/>
+<polygon points="540,340 531,331 549,331" fill="#57606a"/>
+<line x1="730" y1="260" x2="890" y2="340" stroke="#57606a" stroke-width="2"/>
+<polygon points="890,340 882,336 880,346" fill="#57606a"/>
+<g>
+<rect x="24" y="545" width="1032" height="90" rx="12" fill="#ffebe9" stroke="#cf222e" stroke-width="2"/>
+<path d="M 36 545 H 1044 Q 1056 545 1056 557 V 576 H 24 V 557 Q 24 545 36 545 Z" fill="#cf222e"/>
+<text x="540" y="567" text-anchor="middle" font-size="13" font-weight="bold" fill="#ffffff" font-family="Segoe UI, Verdana, Arial, sans-serif">Regra de ouro (cliente + servidor)</text>
+<text x="540" y="590" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">Nenhum caminho → erro “selecione o PDF, os títulos ou o modelo padrão”. Padrão + PDF/títulos → erro de exclusividade. Servidor</text>
+<text x="540" y="604" text-anchor="middle" font-size="11" fill="#24292f" font-family="Segoe UI, Verdana, Arial, sans-serif">revalida tudo (FormData chega como string).</text>
+</g>
+</svg>

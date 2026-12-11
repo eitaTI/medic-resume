@@ -192,9 +192,9 @@ export async function criarCardJira(clinica: ClinicaParaJira): Promise<string> {
 
   console.log(`[Jira] Iniciando criação de card para: ${clinica.nomeClinica}`)
   console.log(`[Jira] Base URL: ${jiraBaseUrl}`)
-  console.log(`[Jira] Project: ${process.env.JIRA_PROJECT_KEY || 'EITATI'}`)
+  console.log(`[Jira] Project: ${process.env.JIRA_PROJECT_KEY || 'ZSCAN'}`)
   console.log(`[Jira] Issue Type: ${process.env.JIRA_ISSUE_TYPE || 'Task'}`)
-  console.log(`[Jira] Labels: ${process.env.JIRA_LABELS || 'medic-resume'}`)
+  console.log(`[Jira] Labels: ${process.env.JIRA_LABELS || 'zsc-formularios'}`)
   console.log(`[Jira] Email: ${process.env.JIRA_EMAIL}`)
 
   const client = new Version3Client({
@@ -207,7 +207,7 @@ export async function criarCardJira(clinica: ClinicaParaJira): Promise<string> {
     },
   })
 
-  const labels = (process.env.JIRA_LABELS || 'medic-resume')
+  const labels = (process.env.JIRA_LABELS || 'zsc-formularios')
     .split(',')
     .map((l) => l.trim())
     .filter(Boolean)
@@ -221,7 +221,7 @@ export async function criarCardJira(clinica: ClinicaParaJira): Promise<string> {
     const issue = await client.issues.createIssue({
       fields: {
         summary: `${rotuloTipoProcesso(clinica.tipoProcesso)}Clínica aprovada: ${clinica.nomeClinica}`,
-        project: { key: process.env.JIRA_PROJECT_KEY || 'EITATI' },
+        project: { key: process.env.JIRA_PROJECT_KEY || 'ZSCAN' },
         issuetype: { name: process.env.JIRA_ISSUE_TYPE || 'Task' },
         labels,
         description: {

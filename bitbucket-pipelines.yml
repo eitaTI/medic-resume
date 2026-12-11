@@ -1,0 +1,46 @@
+image: node:24
+
+definitions:
+  steps:
+    - step: &test
+        name: Lint, build e testes
+        caches:
+          - node
+          - pnpm
+        script:
+          - corepack enable
+          - pnpm install --frozen-lockfile
+          - pnpm rebuild better-sqlite3
+          # Segredos dummy — o Jira é intencionalmente mockado/fail-open nos testes.
+          - cp .env.example .env
+          - cp .env.example .env.test
+          - pnpm lint
+          - pnpm build
+          - pnpm test
+          - pnpm exec playwright install --with-deps chromium
+          - pnpm test:e2e
+    - step: &docker
+        name: Build e push da imagem
+        services:
+          - docker
+        script:
+          # Registry configurado nas variáveis do repositório (Repository settings → Pipelines → Repository variables):
+          # DOCKER_REGISTRY (ex.: registry.seu-dominio.com), DOCKER_IMAGE (ex.: projetos_internos/zsc_formularios),
+          # DOCKER_USERNAME e DOCKER_PASSWORD (App password com escrita em Container Registry).
+          - export IMAGE="${DOCKER_REGISTRY}/${DOCKER_IMAGE}:latest"
+          - export SHA_IMAGE="${DOCKER_REGISTRY}/${DOCKER_IMAGE}:${BITBUCKET_COMMIT:0:7}"
+          - echo "${DOCKER_PASSWORD}" | docker login "${DOCKER_REGISTRY}" --username "${DOCKER_USERNAME}" --password-stdin
+          - docker build -t "${IMAGE}" -t "${SHA_IMAGE}" .
+          - docker push "${IMAGE}"
+          - docker push "${SHA_IMAGE}"
+
+pipelines:
+  default:
+    - step: *test
+  branches:
+    main:
+      - step: *test
+      - step: *docker
+  tags:
+    'v*':
+      - step: *docker

@@ -1,6 +1,6 @@
 # Padrões de Git
 
-Convenções de versionamento para o projeto Medic Resume.
+Convenções de versionamento do projeto Zsc Formulários.
 
 ## Branches
 
@@ -46,10 +46,10 @@ node_modules/  .next/  .env  .env.local  *.db  backups/  data/uploads/
 - ❌ Commits gigantes com múltiplas mudanças
 - ❌ Mensagens vagas como "fix" ou "update"
 
-## Checklist de PR
+## Checklist de Pull Request
 
 - [ ] Compila sem erros TypeScript
 - [ ] Componentes na pasta correta
 - [ ] Server Actions em `actions/`
 - [ ] Documentação atualizada
-- [ ] PR com descrição clara
+- [ ] Pull request com descrição clara
